@@ -1,7 +1,27 @@
 ## **1. Download Sample Project**
 First you need to download sample project from <a href="https://github.com/danimahardhika/candybar-sample" target="_blank">here</a>.
+
 ## **2. Import Project to Android Studio**
 Copy `candybar-sample-master.zip` to your Android Studio Project folder, then extract it. After that you will see `candybar-sample-master` folder, rename it to your icon pack project name. You may want to delete `candybar-sample-master.zip`.
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5d3YwTmZfWVE0bDg" width="600" align="middle"></p>
 Open Android Studio, choose **File - New - Import project** or **Import project (Eclipse ADT, Gradle, etc.)**.
+
 ## **3. Rename Project Package Name**
+Take a look at Project Navigation on left side of Android Studio, expand **app** -> expand **java** -> expand `com.material.dashboard.candybar.sample`.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5aHZ6S3kzSGZ5bm8" width="380" align="middle"></p>
+On top side of Project Navigation, choose **Show Options Menu**, uncheck **Compact Empty Middle Packages**.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5cFE0bDh4bW5Kd0k" width="380" align="middle"></p>
+For example I want to change package name to `com.daeva112.iconpack.kendra.free`. Right click on `com` -> new -> package -> type `daeva112`. Right click on `daeva112` -> new -> package -> type `iconpack`. Right click on `iconpack` -> new -> package -> type `kendra`. Right click on `kendra` -> new -> package -> type `free`. Now it should looks like image below.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5MUhYb3g1NzAtc2s" width="380" align="middle"></p>
+Select `activities`, `applications`, `licenses`, and `services` package (ctrl + left click). Drag to `free` package, choose **Refactor**. Now it should looks like image below.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5eWFtZGFTM1NGVmM" width="380" align="middle"></p>
+Check **Compact Empty Middle Packages** and delete `com.material.dashboard.candybar.sample` package.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5Um01WFVtRHlUUXM" width="380" align="middle"></p>
+Open `AndroidManifest.xml`, change `package="com.material.dashboard.candybar.sample"` to your package name, for example `package="com.daeva112.iconpack.kendra.free"`. Still inside `AndroidManifest.xml`, scroll to bottom, take a look on image below, make sure B is same to A.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5NHh2a0VoRDZWXzA" width="600" align="middle"></p>
+Open module:app `build.gradle`, change `applicationId "com.material.dashboard.candybar.sample"` to your package name, for example `applicationId "com.daeva112.iconpack.kendra.free"`. Open **Edit** -> **Find** -> **Replace in Path**. Text to find `import com.material.dashboard.candybar.sample.R;`. Replace with `import com.your.package.name.R;`, example `import com.daeva112.iconpack.kendra.free.R;`. Click **Find** then choose **All Files**.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5d1pfOG00Wk1VZVE" width="380" align="middle"></p>
+**Sync Project with Gradle Files**
+<p><b>DONE</b>, you are ready to use CandyBar in your Icon Pack</p>
+
+
