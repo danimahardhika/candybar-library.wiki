@@ -1,1 +1,1 @@
-Welcome to the candybar-library wiki!
+Welcome to the CandyBar wiki
