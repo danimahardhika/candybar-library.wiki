@@ -1,0 +1,1 @@
+Setup the dashboard from <a href="https://github.com/danimahardhika/candybar-library/wiki/Setup">here</a>, then CandyBar will handle the rest.
