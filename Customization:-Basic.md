@@ -36,21 +36,28 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `dev_email` &#8594; Email address that will be used to send icon request.
 
 #### Cloud Wallpapers
-* `wallpaper_json` &#8594; Wallpaper json link. If your Icon Pack doesn't contains any wallpaper, just set to empty `<string name="wallpaper_json"></string>`. Wallpapers section in navigation drawer will not visible.
+* `wallpaper_json` &#8594; Wallpaper json link. You can see json example <a href="https://github.com/danimahardhika/candybar-library/blob/master/json%20example/wallpaper_example.json">here</a>. If your Icon Pack doesn't contains any wallpaper, just set to empty `<string name="wallpaper_json"></string>`. Wallpapers section in navigation drawer will not visible.
 * `wallpaper_update_every_days` &#8594; Auto update wallpaper library. After cloud wallpapers loaded, wallpapers will be saved in database. After that rather than loading cloud wallpapers from json, dashboard will load wallpapers from database. After the value of `wallpaper_update_every_days` days, wallpaper library will be automatically refreshed without swipe down to refresh when user open wallpapers section.
 * `card_wallpaper_auto_generated_color` &#8594; `(true)` Wallpaper card background color will be generated automatically based on wallpaper vibrant color. `(false)` Wallpaper card background will remain white or dark grey depends on theme used, light or dark.
 
 #### About
 * `about_image` &#8594; About header image, you can use drawable or image url for about header image.
 * `about_profile_image` &#8594; Profile image on about header, you can use drawable or image url for profile image.
-* `about_title` &#8594;
-* `about_desc` &#8594;
+* `about_title` &#8594; Text below `about_profile_image`.
+* `about_desc` &#8594; Text below `about_title`.
+* `about_email_title` &#8594; Email text.
+* `about_email` &#8594; Email address that will be used to contact developer from about. If you don't want to show email just set `about_email` to empty `<string name="about_email"></string>`.
+* `about_link_1_title` &#8594; Link 1 text. Link 1 must be included.
+* `about_link_1_url` &#8594; Link 1 url, you can set url freely, just put the url here.
+* `about_link_2_title` &#8594; Link 2 text. Link 2 is optional.
+* `about_link_2_url` &#8594; Link 2 url, you can set url freely, just put the url here. If you don't want to show link 2, just set `about_link_2_url` to empty `<string name="about_link_2_url"></string>`.
 
 #### Donation
 * `enable_donation` &#8594; `(true)` Enable and show donation in navigation drawer. `(false)` Disable and hide donation in navigation drawer.
 
 ## 2. Donation and Premium Request
-Open `License.java` inside `licenses` package.
+**NOTE: IF YOU DISABLE DONATION AND PREMIUM REQUEST, JUST IGNORE THIS.** 
+<br>But if you enable one of them, Donation, Premium Request or both of them, you need to open `License.java` inside `licenses` package. 
 
 ## 3. Dashboard Icons
 Open `dashboard_icons.xml` inside values folder.
