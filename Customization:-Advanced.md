@@ -47,3 +47,11 @@ Those are icon name for home features. If you want to replace the icon, create i
 * `ic_launcher_zenui.png` &#8594; ZenUI Launcher
 
 Those are icon name for launchers. If you want to replace the icon, create image `.png` format with `192 x 192` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
+
+## 5. Dashboard Font
+Default font used is Roboto. If you want to change it, create folder inside `assets` folder named `fonts`. You will need 3 types of font for regular, medium, and bold.
+* `Font-Bold.ttf` &#8594; Bold font
+* `Font-Medium.ttf` &#8594; Medium font
+* `Font-Regular.ttf` &#8594; Default font
+
+Rename your font exactly same as font name provided above. Copy to `fonts` folder inside `assets` folder.
