@@ -6,4 +6,5 @@
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5Uk1oMGp0NExGV3c" width="400" align="middle"></p>
 * Set product name, description, and price. After finished don't forget to save and set In-app product to **Active**.
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5TGZwaE4yajRWTU0" width="400" align="middle"></p>
-* Use the same method to create another In-app products.
+* Use the same method to create another In-app products. Copy all of your In-app product id to `License.java`.
+* Once everything is done, you can enable Donation and Premium Request in `dashboard_configurations.xml`.
