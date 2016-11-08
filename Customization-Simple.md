@@ -15,5 +15,16 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 #### Home
 * `home_title` &#8594; Text on home image.
 * `home_subtitle` &#8594; Text on home image below `home_title`.
+* `home_image` &#8594; You can use drawable or image url for home image.
+* `home_description` &#8594; Description below home image. If you don't want to show description just set this to empty `<string name="home_image"></string>`.
+* `home_features` &#8594;
+* `google_play_dev` &#8594;
 
+## 2. Dashboard Icons
+Open `dashboard_icons.xml` inside values folder.
 
+## 3. Icon Pack Related
+Open `dashboard_icon_pack.xml` inside values folder.
+
+## 4. Changelog
+Open `changelog.xml` inside values folder, changelog support html formatting.
