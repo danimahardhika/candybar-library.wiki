@@ -12,10 +12,20 @@ Open `colors.xml` inside values folder.
 * `ic_drawer_about.png` &#8594; About
 * `ic_drawer_donate.png` &#8594; Support Development
 
-Those are icon name for navigation drawer icons. If you want to replace the icon, create image `.png` format with `114 x 114` dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
+Those are icon name for navigation drawer icons. If you want to replace the icon, create image `.png` format with `114 x 114` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
 <p><b>NOTE:</b> You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
 
-## 3. Launchers Icon
+## 3. Home Features Icon
+* `ic_features_icons.png` &#8594; Feature number of icons
+* `ic_features_quality.png` &#8594; Feature icons quality
+* `ic_features_wallpapers.png` &#8594; Feature wallpapers
+* `ic_features_muzei.png` &#8594; Feature Muzei Live Wallpaper
+* `ic_features_launchers.png` &#8594; Feature supported launchers
+* `ic_features_others.png` &#8594; Feature other
+
+Those are icon name for home features. If you want to replace the icon, create image `.png` format with `114 x 114` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
+
+## 4. Launchers Icon
 * `ic_launcher_action.png` &#8594; Action Launcher
 * `ic_launcher_adw.png` &#8594; ADW Launcher
 * `ic_launcher_apex.png` &#8594; Apex Launcher
@@ -35,3 +45,5 @@ Those are icon name for navigation drawer icons. If you want to replace the icon
 * `ic_launcher_smart.png` &#8594; Smart Launcher
 * `ic_launcher_solo.png` &#8594; Solo Launcher
 * `ic_launcher_zenui.png` &#8594; ZenUI Launcher
+
+Those are icon name for launchers. If you want to replace the icon, create image `.png` format with `192 x 192` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
