@@ -65,5 +65,18 @@ Open `dashboard_icons.xml` inside values folder.
 ## 4. Icon Pack Related
 Open `dashboard_icon_pack.xml` inside values folder.
 
+#### Icon Pack Name
+* `app_name` &#8594;
+* `theme_title` &#8594;
+* `theme_name` &#8594;
+
+#### Icon Pack Creator
+
+#### Icon Pack Developer Website
+
+#### Icon Pack Description
+
+#### Icon Pack Previews
+
 ## 5. Changelog
 Open `changelog.xml` inside values folder, changelog support html formatting.
