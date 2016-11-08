@@ -76,3 +76,6 @@ Open `apex_settings.xml` inside values folder.
 * `drawer_shadow_color`
 * `drawer_tab_text_color`
 * `drawer_text_color`
+
+## 7. Frequently Asked Questions
+You can add more question and answer for FAQs, open `dashboard_faqs.xml` inside values folder.
