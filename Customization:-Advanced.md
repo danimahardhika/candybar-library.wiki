@@ -57,4 +57,21 @@ Default font used is Roboto. If you want to change it, create folder inside `ass
 Rename your font exactly same as font name provided above. Copy to `fonts` folder inside `assets` folder.
 
 ## 6. Apex Launcher Settings
-Open `apex_settings.xml` inside `values` folder.
+Open `apex_settings.xml` inside values folder.
+* `drawer_background_color` &#8594; App drawer background color. Format with Hex color codes, `#aarrggbb`.
+<br>`aa` &#8594; Alpha
+<br>`rr` &#8594; Red
+<br>`gg` &#8594; Green
+<br>`bb` &#8594; Blue
+
+<p>I'm not sure about the rest
+
+* `drawer_icon_dark`
+* `drawer_icon_text_color`
+* `drawer_list_selector_dark_pressed`
+* `drawer_list_selector_light_pressed`
+* `drawer_selected_dark`
+* `drawer_selected_light`
+* `drawer_shadow_color`
+* `drawer_tab_text_color`
+* `drawer_text_color`
