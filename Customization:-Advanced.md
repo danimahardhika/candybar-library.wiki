@@ -55,3 +55,6 @@ Default font used is Roboto. If you want to change it, create folder inside `ass
 * `Font-Regular.ttf` &#8594; Default font
 
 Rename your font exactly same as font name provided above. Copy to `fonts` folder inside `assets` folder.
+
+## 6. Apex Launcher Settings
+Open `apex_settings.xml` inside `values` folder.
