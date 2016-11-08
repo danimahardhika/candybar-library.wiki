@@ -1,3 +1,4 @@
+<p><b>NOTE:</b> <i>Customization <b>mostly</b> related to dashboard, not Icon Pack.</i></p>
 ## 1. Dashboard Configurations
 Open `dashboard_configurations.xml` inside values folder, there will be a lot of options to configure the dashboard.
 #### Theme
