@@ -1,3 +1,4 @@
+<p><b>NOTE:</b> <i>Customization <b>mostly</b> related to dashboard, not Icon Pack.</i></p>
 ## 1. Dashboard Colors
 Open `colors.xml` inside values folder.
 
