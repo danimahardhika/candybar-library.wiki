@@ -60,19 +60,25 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 <br>But if you enable one of them, Donation, Premium Request or both of them, you need to open `License.java` inside `licenses` package. 
 
 * `private static final boolean ENABLE_LICENSE_CHECKER` &#8594; `(true)` Enable license checker. `(false)` Disable license checker.
-* `private static final byte[] SALT` &#8594; Random bytes. For easy way you go to this site <a href="https://www.random.org/strings/">www.random.org</a>. 
+* `private static final byte[] SALT` &#8594; Random bytes. For easy way you can go to this site <a href="https://www.random.org/strings/">www.random.org</a>. 
 <br>1. Set generate **20** random strings. 
 <br>2. Each string should be **2** character long. 
-<br>3. Check**numerick digit (0-9)**. 
+<br>3. Check **numerick digit (0-9)**. 
 <br>4. Choose **each string should be unique**
 <br>5. Get string
-<br>Here an example 
+<p>_Here an example_</p>
 ```java
 private static final byte[] SALT = new byte[] {
     66, 57, 94, 14, 05, 33, 22, 55, 10, 48, 90, 45, 40, 02, 36, 88, 76, 71, 86, 51
 };
 ````
-
+* `private static final String LICENSE_KEY` &#8594; You can get your license key from Google Developer Console. Open your app, choose **Services & APIs**, you will see your license key there.
+<p>_Here an example_</p>
+```java
+private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
+```
+* `private static final InAppBilling[] PREMIUM_REQUEST_PRODUCTS` &#8594; Premium request InApp Product Id.
+* `private static final InAppBilling[] DONATION_PRODUCT` &#8594; Donation InApp Product Id.
 
 ## 3. Dashboard Icons
 Open `dashboard_icons.xml` inside values folder.
