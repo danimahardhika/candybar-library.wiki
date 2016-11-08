@@ -1,7 +1,37 @@
 ## 1. Dashboard Colors
 Open `colors.xml` inside values folder.
 
-## 2. Dashboard Frequently Asked Questions (FAQs)
-If you want to add more question and answer, open `dashboard_faqs.xml`.
+## 2. Navigation Drawer Icons
+* `ic_drawer_home.png` &#8594; Home
+* `ic_drawer_apply.png` &#8594; Apply
+* `ic_drawer_icons.png` &#8594; Icons
+* `ic_drawer_request.png` &#8594; Icon Request
+* `ic_drawer_wallpapers.png` &#8594; Wallpapers
+* `ic_drawer_settings.png` &#8594; Settings
+* `ic_drawer_faqs.png` &#8594; FAQs
+* `ic_drawer_about.png` &#8594; About
+* `ic_drawer_donate.png` &#8594; Support Development
 
-## 3. Launchers Icon
+Those are icon name for navigation drawer icons. If you want to replace the icon, create image `.png` format with `114 x 114` dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
+<p><b>NOTE:</b> You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
+
+## 2. Launchers Icon
+* `ic_launcher_action.png` &#8594; Action Launcher
+* `ic_launcher_adw.png` &#8594; ADW Launcher
+* `ic_launcher_apex.png` &#8594; Apex Launcher
+* `ic_launcher_atom.png` &#8594; Atom Launcher
+* `ic_launcher_aviate.png` &#8594; Aviate Launcher
+* `ic_launcher_cm.png` &#8594; CM Theme Engine
+* `ic_launcher_go.png` &#8594; GO Launcher
+* `ic_launcher_holo.png` &#8594; Holo Launcher
+* `ic_launcher_holohd.png` &#8594; Holod Launcher HD
+* `ic_launcher_kk.png` &#8594; KK Launcher
+* `ic_launcher_lg.png` &#8594; LG Home
+* `ic_launcher_lucid.png` &#8594; Lucid Launcher
+* `ic_launcher_mini.png` &#8594; Mini Launcher
+* `ic_launcher_next.png` &#8594; Next Launcher
+* `ic_launcher_nova.png` &#8594; Nova Launcher
+* `ic_launcher_s.png` &#8594; S Launcher
+* `ic_launcher_smart.png` &#8594; Smart Launcher
+* `ic_launcher_solo.png` &#8594; Solo Launcher
+* `ic_launcher_zenui.png` &#8594; ZenUI Launcher
