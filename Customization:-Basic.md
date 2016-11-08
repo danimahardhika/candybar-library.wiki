@@ -85,6 +85,11 @@ private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 ## 3. Dashboard Icons
 Open `dashboard_icons.xml` inside values folder.
 
+* `icon_thumb_size` &#8594; Icon size.
+* `icon_picker_column_width` &#8594; Icon column width. Icon size + 32dp.
+* `show_icon_name` &#8594; `(true)` Show icon name below icon. `(false)` Hide icon name below icon.
+* `icon_sections` &#8594; Sections title.
+
 ## 4. Icon Pack Related
 Open `dashboard_icon_pack.xml` inside values folder.
 
@@ -117,3 +122,9 @@ Open `dashboard_icon_pack.xml` inside values folder.
 
 ## 5. Changelog
 Open `changelog.xml` inside values folder, changelog support html formatting.
+
+* `changelog_date` &#8594; Version date, will be shown below version number in changelog dialog. If you don't want to show data, just set `changelog_date` to empty `<string name="changelog_date"></string>`.
+* `changelog` &#8594; Your changelog. Support html formatting.
+<br>`<b>Text</b>` &#8594; **Bold text**
+<br>`<i>Text</i>` &#8594; _Italic text_
+<br>`<u>Text</u>` &#8594; <u>Underline text</u>
