@@ -15,7 +15,7 @@ Open `colors.xml` inside values folder.
 Those are icon name for navigation drawer icons. If you want to replace the icon, create image `.png` format with `114 x 114` dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
 <p><b>NOTE:</b> You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
 
-## 2. Launchers Icon
+## 3. Launchers Icon
 * `ic_launcher_action.png` &#8594; Action Launcher
 * `ic_launcher_adw.png` &#8594; ADW Launcher
 * `ic_launcher_apex.png` &#8594; Apex Launcher
