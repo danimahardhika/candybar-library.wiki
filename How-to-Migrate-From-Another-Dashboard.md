@@ -1,1 +1,3 @@
-Setup the dashboard from <a href="https://github.com/danimahardhika/candybar-library/wiki/Setup">here</a>, then CandyBar will handle the rest.
+1. Setup the dashboard from [here](https://github.com/danimahardhika/candybar-library/wiki/Setup)
+2. Do necessary customization from [here](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic)
+3. Then CandyBar will handle the rest
