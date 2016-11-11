@@ -16,6 +16,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `ic_splash_screen.png` &#8594; Splash screen icon located in drawable-nodpi folder. Replace it with your own icon.
 
 #### Home
+* `enable_quick_apply` &#8594; Quick apply icon pack to default launcher. `(true)` Enable quick apply. `(false)` Disable quick apply.
 * `home_title` &#8594; Text on home image.
 * `home_subtitle` &#8594; Text on home image below `home_title`.
 * `home_image` &#8594; Home image, you can use drawable or image url for home image.
