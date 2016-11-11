@@ -20,7 +20,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 #### Splash Screen
 * `use_splash_screen` &#8594; `(true)` Show splash screen when the app opened. `(false)` Don't show splash screen when the app opened.
 * `splash_screen_duration` &#8594; Duration of splash screen in milliseconds. If splash screen disabled `(use_splash_screen = false)` just ignore this option.
-* `ic_splash_screen.png` &#8594; Splash screen icon located in drawable-nodpi folder. Replace it with your own icon.
+* `ic_splash_screen.png` &#8594; Splash screen icon located in `drawable-nodpi` folder. Replace it with your own icon.
 
 #### Home
 * `enable_quick_apply` &#8594; Quick apply icon pack to default launcher. `(true)` Enable quick apply. `(false)` Disable quick apply.
@@ -73,7 +73,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `private static final byte[] SALT` &#8594; Random bytes. For easy way you can go to this site <a href="https://www.random.org/strings/">www.random.org</a>. 
 <br>1. Set generate **20** random strings. 
 <br>2. Each string should be **2** character long. 
-<br>3. Check **numerick digit (0-9)**. 
+<br>3. Check **numeric digit (0-9)**. 
 <br>4. Choose **each string should be unique**
 <br>5. Get string
 <p>_Here an example_</p>
@@ -95,7 +95,7 @@ private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 **<p>More info about InApp-Purchase can be found [here](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase).<p>**
 
 ## 3. Dashboard Icons
-Open `dashboard_icons.xml` inside values folder.
+Open `dashboard_icons.xml` inside values folder. Place your icon, `*.png` files, inside `drawable-nodpi` folder.
 
 * `icon_thumb_size` &#8594; Icon size.
 * `icon_picker_column_width` &#8594; Icon column width. Icon size + 32dp.
