@@ -83,7 +83,7 @@ private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 * `private static final InAppBilling[] PREMIUM_REQUEST_PRODUCTS` &#8594; Premium request InApp Product Id.
 * `private static final InAppBilling[] DONATION_PRODUCT` &#8594; Donation InApp Product Id.
 
-**<p>More info about InApp-Purchase can be found <a href"https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase">here</a>.</p>**
+**<p>More info about InApp-Purchase can be found [here](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase).<p>**
 
 ## 3. Dashboard Icons
 Open `dashboard_icons.xml` inside values folder.
