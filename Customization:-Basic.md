@@ -1,4 +1,11 @@
 <p><b>NOTE:</b> <i>Customization <b>mostly</b> related to dashboard, not Icon Pack.</i></p>
+Files that you need to see:
+<br>1. [`dashboard_configurations.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#1-dashboard-configurations)
+<br>2. [`License.java`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#2-license-checker-donation-and-premium-request)
+<br>3. [`dashboard_icons.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#3-dashboard-icons)
+<br>4. [`dashboard_icon_pack.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#4-icon-pack-related)
+<br>5. [`changelog.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#5-changelog)
+
 ## 1. Dashboard Configurations
 Open `dashboard_configurations.xml` inside values folder, there will be a lot of options to configure the dashboard.
 #### Theme
