@@ -37,7 +37,8 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `dev_email` &#8594; Email address that will be used to send icon request.
 
 #### Cloud Wallpapers
-* `wallpaper_json` &#8594; Wallpaper json link. You can see json example <a href="https://github.com/danimahardhika/candybar-library/blob/master/json%20example/wallpaper_example.json">here</a>. If your Icon Pack doesn't contains any wallpaper, just set to empty `<string name="wallpaper_json"></string>`. Wallpapers section in navigation drawer will not visible.
+* `wallpaper_json` &#8594; Wallpaper json link. You can see json example <a href="https://github.com/danimahardhika/candybar-library/blob/master/json%20example/wallpaper_example.json">here</a>. If your Icon Pack doesn't contains any wallpaper, just set to empty `<string name="wallpaper_json"></string>`. Wallpapers section in navigation drawer will not visible. 
+<p><b>NOTE:</b> Your wallpaper format <b>MUST</b> be jpeg or jpg.</p>
 * `wallpaper_update_every_days` &#8594; Auto update wallpaper library. After cloud wallpapers loaded, wallpapers will be saved in database. After that rather than loading cloud wallpapers from json, dashboard will load wallpapers from database. After the value of `wallpaper_update_every_days` days, wallpaper library will be automatically refreshed without swipe down to refresh when user open wallpapers section.
 * `card_wallpaper_auto_generated_color` &#8594; `(true)` Wallpaper card background color will be generated automatically based on wallpaper vibrant color. `(false)` Wallpaper card background will remain white or dark grey depends on theme used, light or dark.
 
