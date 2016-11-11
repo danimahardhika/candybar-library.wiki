@@ -89,7 +89,7 @@ private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 ```
 **NOTE:** You need to setup `SALT` and `LICENSE_KEY` if you enable **License Checker**. You need to setup only `LICENSE_KEY` if you disable **License Checker** and enable **Donation** or **Premium Request**.
 
-* `private static final InAppBilling[] PREMIUM_REQUEST_PRODUCTS` &#8594; Premium request InApp Product Id.
+* `private static final InAppBilling[] PREMIUM_REQUEST_PRODUCTS` &#8594; Premium request InApp Product Id and Premium request count.
 * `private static final InAppBilling[] DONATION_PRODUCT` &#8594; Donation InApp Product Id.
 
 **<p>More info about InApp-Purchase can be found [here](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase).<p>**
