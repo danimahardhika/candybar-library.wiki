@@ -58,9 +58,9 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 #### Donation
 * `enable_donation` &#8594; `(true)` Enable and show donation in navigation drawer. `(false)` Disable and hide donation in navigation drawer.
 
-## 2. Donation and Premium Request
-**NOTE: IF YOU DISABLE DONATION AND PREMIUM REQUEST, JUST IGNORE THIS.** 
-<br>But if you enable one of them, Donation, Premium Request or both of them, you need to open `License.java` inside `licenses` package. 
+## 2. License Checker, Donation and Premium Request
+**NOTE: IF YOU DISABLE LICENSE CHECKER, DONATION AND PREMIUM REQUEST, JUST IGNORE THIS.** 
+<br>But if you enable one of them, License Checker, Donation, Premium Request or three of them, you need to open `License.java` inside `licenses` package. 
 
 * `private static final boolean ENABLE_LICENSE_CHECKER` &#8594; `(true)` Enable license checker. `(false)` Disable license checker.
 * `private static final byte[] SALT` &#8594; Random bytes. For easy way you can go to this site <a href="https://www.random.org/strings/">www.random.org</a>. 
