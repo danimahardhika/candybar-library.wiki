@@ -16,7 +16,7 @@ Open `colors.xml` inside values folder.
 * `navigationViewTextSelected` &#8594; **(11)**
 * `navigationViewTextSelectedDark` &#8594; `navigationViewTextSelectedDark` for dark theme
 
-<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXFzMk05M0xoZWc" width="230" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5a1RpQ3RpVVg0Qjg" width="230" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5YmNacHdvM0NJSk0" width="230" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5U1pyd2k2SG5hVWs" width="230" align="middle"> </p>
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXFzMk05M0xoZWc" width="250" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5a1RpQ3RpVVg0Qjg" width="250" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5YmNacHdvM0NJSk0" width="250" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5U1pyd2k2SG5hVWs" width="250" align="middle"> </p>
 
 ## 2. Navigation Drawer Icons
 * `ic_drawer_home.png` &#8594; Home
