@@ -2,6 +2,22 @@
 ## 1. Dashboard Colors
 Open `colors.xml` inside values folder.
 
+* `colorPrimary` &#8594; **(1)**
+* `colorPrimaryDark` &#8594; **(2)**. On Android M, status bar icon color automatically changed based on `colorPrimaryDark` color. `#C0C0C0` - `#FFFFFF` will be marked as light, status bar icon color will be set to dark (black). Other than that color, status bar icon color will be set to light (white).
+* `colorAccent` &#8594; **(8)**
+* `darkColorPrimary` &#8594; `colorPrimary` for dark theme.
+* `darkColorPrimaryDark` &#8594; `colorPrimaryDark` for dark theme.
+* `darkColorAccent` &#8594; `colorAccent` for dark theme.
+* `splashColor` &#8594; Splash screen background color.
+* `navigationViewTitle` &#8594; **(10)**
+* `navigationViewTitleBack` &#8594; **(9)**
+* `navigationViewText` &#8594; **(12)**
+* `navigationViewTextDark` &#8594; `navigationViewText` for dark theme
+* `navigationViewTextSelected` &#8594; **(11)**
+* `navigationViewTextSelectedDark` &#8594; `navigationViewTextSelectedDark` for dark theme
+
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXFzMk05M0xoZWc" width="200" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5a1RpQ3RpVVg0Qjg" width="200" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5YmNacHdvM0NJSk0" width="200" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5U1pyd2k2SG5hVWs" width="200" align="middle"> </p>
+
 ## 2. Navigation Drawer Icons
 * `ic_drawer_home.png` &#8594; Home
 * `ic_drawer_apply.png` &#8594; Apply
