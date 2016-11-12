@@ -87,6 +87,7 @@ Those are icon name for navigation drawer icons. If you want to replace the icon
 * `ic_features_others.png` &#8594; Feature other
 
 Those are icon name for home features. If you want to replace the icon, create image `.png` format with `114 x 114` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
+<p><b>NOTE:</b> You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
 
 ## 4. Launcher Icons
 * `ic_launcher_action.png` &#8594; Action Launcher
