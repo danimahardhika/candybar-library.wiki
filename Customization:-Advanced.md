@@ -2,7 +2,7 @@
 ## 1. Dashboard Colors
 Open `colors.xml` inside values folder.
 
-* `colorPrimary` &#8594; **(1)**
+* `colorPrimary` &#8594; **(1)**. `colorPrimary` will be used as background for `home_image`, `navigation_view_header`, and `about_image` when you set them to empty.
 * `colorPrimaryDark` &#8594; **(2)**. On Android M, status bar icon color automatically changed based on `colorPrimaryDark` color. `#C0C0C0` - `#FFFFFF` will be marked as light, status bar icon color will be set to dark (black). Other than that color, status bar icon color will be set to light (white).
 * `colorAccent` &#8594; **(8)**
 * `darkColorPrimary` &#8594; `colorPrimary` for dark theme.
