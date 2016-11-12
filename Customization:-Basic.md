@@ -140,3 +140,9 @@ Open `changelog.xml` inside values folder, changelog support html formatting.
 <br>`<b>Text</b>` &#8594; **Bold text**
 <br>`<i>Text</i>` &#8594; _Italic text_
 <br>`<u>Text</u>` &#8594; <u>Underline text</u>
+
+#### Change Icon Pack Version
+Open module:app `build.gradle`.
+
+* `versionCode`
+* `versionName`
