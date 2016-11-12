@@ -8,13 +8,32 @@ Open `colors.xml` inside values folder.
 * `darkColorPrimary` &#8594; `colorPrimary` for dark theme.
 * `darkColorPrimaryDark` &#8594; `colorPrimaryDark` for dark theme.
 * `darkColorAccent` &#8594; `colorAccent` for dark theme.
+
+#### Splash Screen
 * `splashColor` &#8594; Splash screen background color.
+
+#### Navigation Drawer
 * `navigationViewTitle` &#8594; **(10)**
 * `navigationViewTitleBack` &#8594; **(9)**
 * `navigationViewText` &#8594; **(12)**
-* `navigationViewTextDark` &#8594; `navigationViewText` for dark theme
+* `navigationViewTextDark` &#8594; `navigationViewText` for dark theme.
 * `navigationViewTextSelected` &#8594; **(11)**
-* `navigationViewTextSelectedDark` &#8594; `navigationViewTextSelectedDark` for dark theme
+* `navigationViewTextSelectedDark` &#8594; `navigationViewTextSelected` for dark theme.
+
+#### Swipe Refresh
+* `swipeRefresh` &#8594; Swipe refresh icon color in wallpapers section.
+
+#### Toolbar
+* `toolbarIcon` &#8594; **(3)**
+* `toolbarIconDark` &#8594; `toolbarIcon` for dark theme.
+
+#### Tab
+* `tabIndicator` &#8594; **(16)**
+* `tabIndicatorDark` &#8594; `tabIndicator` for dark theme.
+* `tabText` &#8594; **(15)**
+* `tabText` &#8594; `tabText` for dark theme.
+* `tabTextSelected` &#8594; **(14)**
+* `tabTextSelectedDark` &#8594; `tabTextSelected` for dark theme.
 
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXFzMk05M0xoZWc" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5a1RpQ3RpVVg0Qjg" width="220" align="middle"></p>
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5YmNacHdvM0NJSk0" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5U1pyd2k2SG5hVWs" width="220" align="middle"> </p>
