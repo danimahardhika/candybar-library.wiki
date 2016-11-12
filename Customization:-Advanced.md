@@ -54,6 +54,7 @@ Default font used is Roboto. If you want to change it, create folder inside `ass
 * `Font-Bold.ttf` &#8594; Bold font
 * `Font-Medium.ttf` &#8594; Medium font
 * `Font-Regular.ttf` &#8594; Default font
+* `Font-Light.ttf` &#8594; Light Font
 
 Rename your font exactly same as font name provided above. Copy to `fonts` folder inside `assets` folder.
 
