@@ -35,6 +35,32 @@ Open `colors.xml` inside values folder.
 * `tabTextSelected` &#8594; **(14)**
 * `tabTextSelectedDark` &#8594; `tabTextSelected` for dark theme.
 
+#### Card
+* `cardBackground` &#8594; **(4)**
+* `cardBackgroundDark` &#8594; `cardBackground` for dark theme.
+* `cardRipple` &#8594; **(17)**
+* `cardRippleDark` &#8594; `cardRipple` for dark theme.
+* `cardSelected` &#8594; Card background color in Icon Request when missing app selected.
+* `cardSelectedDark` &#8594; `cardSelected` for dark theme.
+* `rippleAccent` &#8594; **(19)**
+* `rippleAccentDark` &#8594; `rippleAccent` for dark theme.
+
+#### Attributes
+* `mainBackground` &#8594; **(18)**
+* `mainBackgroundDark` &#8594; `mainBackground` for dark theme.
+* `primaryText` &#8594; **(5)**
+* `primaryTextDark` &#8594; `primaryText` for dark theme.
+* `secondaryText` &#8594; **(7)**
+* `secondaryTextDark` &#8594; `secondaryText` for dark theme.
+* `hintText` &#8594; **(13)**
+* `hintTextDark` &#8594; `hintText` for dark theme.
+* `dividerList` &#8594; **(6)**
+* `dividerListDark` &#8594; `dividerList` for dark theme.
+
+#### Wallpaper Preview
+* `wallpaperStatusBar` &#8594; Wallpaper preview status bar color.
+* `wallpaperToolbar` &#8594; Wallpaper preview status bar color.
+
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXFzMk05M0xoZWc" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5a1RpQ3RpVVg0Qjg" width="220" align="middle"></p>
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5YmNacHdvM0NJSk0" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5U1pyd2k2SG5hVWs" width="220" align="middle"> </p>
 
