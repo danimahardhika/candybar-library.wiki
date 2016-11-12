@@ -26,13 +26,13 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `enable_quick_apply` &#8594; Quick apply icon pack to default launcher. `(true)` Enable quick apply. `(false)` Disable quick apply.
 * `home_title` &#8594; Text on home image.
 * `home_subtitle` &#8594; Text on home image below `home_title`.
-* `home_image` &#8594; Home image, you can use drawable or image url for home image.
+* `home_image` &#8594; Home image, you can use drawable or image url for home image. If you don't want to show image just set to empty `<string name="home_image"></string>`.
 * `home_description` &#8594; Description below home image. If you don't want to show description just set this to empty `<string name="home_description"></string>`.
 * `home_features` &#8594; Icon pack features.
 * `google_play_dev` &#8594; Link to google play store developer. If you don't want to show this just set to empty `<string name="google_play_dev"></string>`.
 
 #### Navigation Drawer
-* `navigation_view_header` &#8594; Navigation drawer header image, you can use drawable or image url.
+* `navigation_view_header` &#8594; Navigation drawer header image, you can use drawable or image url. If you don't want to show image just set to empty `<string name="navigation_view_header"></string>`.
 * `navigation_view_header_height` &#8594; Navigation drawer header image height.
 * `navigation_view_header_title` &#8594; Text on navigation drawer header. If you don't want to show text just set to empty `<string name="navigation_view_header_title"></string>`.
 
@@ -51,7 +51,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `card_wallpaper_auto_generated_color` &#8594; `(true)` Wallpaper card background color will be generated automatically based on wallpaper vibrant color. `(false)` Wallpaper card background will remain white or dark grey depends on theme used, light or dark.
 
 #### About
-* `about_image` &#8594; About header image, you can use drawable or image url for about header image.
+* `about_image` &#8594; About header image, you can use drawable or image url for about header image. If you don't want to show image just set to empty `<string name="about_image"></string>`.
 * `about_profile_image` &#8594; Profile image on about header, you can use drawable or image url for profile image.
 * `about_title` &#8594; Text below `about_profile_image`.
 * `about_desc` &#8594; Text below `about_title`.
