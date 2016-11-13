@@ -37,6 +37,9 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `navigation_view_header_title` &#8594; Text on navigation drawer header. If you don't want to show text just set to empty `<string name="navigation_view_header_title"></string>`.
 
 #### Icon Request
+
+**NOTE:** Icon request reads `appfilter.xml` from `assets` folder.
+
 * `enable_icon_request` &#8594; `(true)` Enable regular icon request. `(false)` Disable regular icon request.
 * `enable_icon_request_limit` &#8594; `(true)` Enable regular icon request limit. `(false)` Disable regular icon request limit.
 * `icon_request_limit` &#8594; Regular icon request limit count. Example if you set `icon_request_limit = 10`, user only able to make 10 request in all time. If regular icon request limit is disabled `(enable_icon_request_limit = false)`, just ignore this.
@@ -44,11 +47,11 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `enable_premium_request` &#8594; `(true)` Enable premium icon request, pay to request. `(false)` Disable premium icon request.
 * `dev_email` &#8594; Email address that will be used to send icon request.
 
-<p><b>NOTE:</b> Icon request reads `appfilter.xml` from `assets` folder.</p>
-
 #### Cloud Wallpapers
 * `wallpaper_json` &#8594; Wallpaper json link. You can see json example <a href="https://github.com/danimahardhika/candybar-library/blob/master/json%20example/wallpaper_example.json">here</a>. If your Icon Pack doesn't contains any wallpaper, just set to empty `<string name="wallpaper_json"></string>`. Wallpapers section in navigation drawer will not visible. 
-<p><b>NOTE:</b> Your wallpaper format <b>MUST</b> be jpeg or jpg.</p>
+
+**NOTE:** Your wallpaper format **MUST** be `*.jpeg` or `*.jpg`.
+
 * `wallpaper_update_every_days` &#8594; Auto update wallpaper library. After cloud wallpapers loaded, wallpapers will be saved in database. After that rather than loading cloud wallpapers from json, dashboard will load wallpapers from database. After the value of `wallpaper_update_every_days` days, wallpaper library will be automatically refreshed without swipe down to refresh when user open wallpapers section.
 * `card_wallpaper_auto_generated_color` &#8594; `(true)` Wallpaper card background color will be generated automatically based on wallpaper vibrant color. `(false)` Wallpaper card background will remain white or dark grey depends on theme used, light or dark.
 
