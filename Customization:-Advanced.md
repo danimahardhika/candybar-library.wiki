@@ -63,7 +63,7 @@ Open `colors.xml` inside values folder.
 
 #### Wallpaper Preview
 * `wallpaperStatusBar` &#8594; Wallpaper preview status bar color.
-* `wallpaperToolbar` &#8594; Wallpaper preview status bar color.
+* `wallpaperToolbar` &#8594; Wallpaper preview toolbar color.
 
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXFzMk05M0xoZWc" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5a1RpQ3RpVVg0Qjg" width="220" align="middle"></p>
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5YmNacHdvM0NJSk0" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5U1pyd2k2SG5hVWs" width="220" align="middle"> </p>
