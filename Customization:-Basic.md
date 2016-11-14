@@ -27,6 +27,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `home_title` &#8594; Text on home image.
 * `home_subtitle` &#8594; Text on home image below `home_title`.
 * `home_image` &#8594; Home image, you can use drawable or image url for home image. If you don't want to show image just set to empty `<string name="home_image"></string>`.
+* `home_image_height` &#8594; `home_image` height.
 * `home_description` &#8594; Description below home image. If you don't want to show description just set this to empty `<string name="home_description"></string>`.
 * `home_features` &#8594; Icon pack features.
 * `google_play_dev` &#8594; Link to google play store developer. If you don't want to show this just set to empty `<string name="google_play_dev"></string>`.
@@ -54,6 +55,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 
 * `wallpaper_update_every_days` &#8594; Auto update wallpaper library. After cloud wallpapers loaded, wallpapers will be saved in database. After that rather than loading cloud wallpapers from json, dashboard will load wallpapers from database. After the value of `wallpaper_update_every_days` days, wallpaper library will be automatically refreshed without swipe down to refresh when user open wallpapers section.
 * `card_wallpaper_auto_generated_color` &#8594; `(true)` Wallpaper card background color will be generated automatically based on wallpaper vibrant color. `(false)` Wallpaper card background will remain white or dark grey depends on theme used, light or dark.
+* `wallpaper_show_name_author` &#8594; `(true)` Show name and author below wallpaper. `(false)` Hide name and author below wallpaper.
 
 #### About
 * `about_image` &#8594; About header image, you can use drawable or image url for about header image. If you don't want to show image just set to empty `<string name="about_image"></string>`.
@@ -102,13 +104,17 @@ private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 ## 3. Dashboard Icons
 Open `dashboard_icons.xml` inside values folder. Place your icon, `*.png` files, inside `drawable-nodpi` folder.
 
+* `enable_global_icon_search` &#8594; `(true)` Use global icons search. `(false)` Icons search only for specific section.
 * `icon_thumb_size` &#8594; Icon size.
 * `icon_picker_column_width` &#8594; Icon column width. Icon size + 32dp.
 * `show_icon_name` &#8594; `(true)` Show icon name below icon. `(false)` Hide icon name below icon.
-* `icon_sections` &#8594; Sections title.
+* ~~`icon_sections` &#8594; Sections title.~~ Since release [**1.0.7**](https://github.com/danimahardhika/candybar-library/releases/tag/1.0.7) dashboard will read icons from `drawable.xml` same as Nova Launcher.
 
 ## 4. Icon Pack Related
 Open `dashboard_icon_pack.xml` inside values folder.
+
+#### Icon Pack Icon
+Take a look inside `mipmap-` folder. Replace `icon.png` with your own icon.
 
 #### Icon Pack Name
 * `app_name`
