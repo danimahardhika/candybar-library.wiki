@@ -24,8 +24,12 @@ Open `colors.xml` inside values folder.
 * `swipeRefresh` &#8594; Swipe refresh icon color in wallpapers section.
 
 #### Toolbar
-* `toolbarIcon` &#8594; **(3)**
+* `toolbarIcon` &#8594; **(3)**. Since release [**1.0.7**](https://github.com/danimahardhika/candybar-library/releases/tag/1.0.7) `home_title` and `home_subtitle` color changed to `homeTitle`.
 * `toolbarIconDark` &#8594; `toolbarIcon` for dark theme.
+
+#### Home
+* `homeTitle`
+* `homeTitleDark` &#8594; `homeTitle` for dark theme.
 
 #### Tab
 * `tabIndicator` &#8594; **(16)**
