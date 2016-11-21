@@ -104,7 +104,10 @@ private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 ## 3. Dashboard Icons
 Open `dashboard_icons.xml` inside values folder. Place your icon, `*.png` files, inside `drawable-nodpi` folder.
 
-* `enable_global_icon_search` &#8594; `(true)` Use global icons search. `(false)` Icons search only for specific section.
+* `enable_global_icon_search` &#8594; `(true)` Use global icons search. `(false)` Icons search only for specific section.'
+
+**NOTE:** Global icon search still a bit buggy. It's not recommended to use this.
+
 * `icon_thumb_size` &#8594; Icon size.
 * `icon_picker_column_width` &#8594; Icon column width. Icon size + 32dp.
 * `show_icon_name` &#8594; `(true)` Show icon name below icon. `(false)` Hide icon name below icon.
