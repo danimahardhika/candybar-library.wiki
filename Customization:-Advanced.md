@@ -80,7 +80,8 @@ Open `colors.xml` inside values folder.
 * `ic_drawer_donate.png` &#8594; Support Development
 
 Those are icon name for navigation drawer icons. If you want to replace the icon, create image `.png` format with `114 x 114` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
-<p><b>NOTE:</b> You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
+
+**NOTE:** You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
 
 ## 3. Home Features Icons
 * `ic_features_icons.png` &#8594; Feature number of icons
@@ -91,7 +92,8 @@ Those are icon name for navigation drawer icons. If you want to replace the icon
 * `ic_features_others.png` &#8594; Feature other
 
 Those are icon name for home features. If you want to replace the icon, create image `.png` format with `114 x 114` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
-<p><b>NOTE:</b> You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
+
+**NOTE:** You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
 
 ## 4. Launcher Icons
 * `ic_launcher_action.png` &#8594; Action Launcher
@@ -125,7 +127,24 @@ Default font used is Roboto. If you want to change it, create folder inside `ass
 
 Rename your font exactly same as font name provided above. Copy to `fonts` folder inside `assets` folder.
 
-## 6. Apex Launcher Settings
+## 6. Exclude Certain Name Inside Icons Preview
+Open `dashboard_icon_name_replacer.xml` inside values folder.
+* `enable_icon_name_replacer` &#8594; `(true)` Enable icon name replacer. `(false)` Disable icon name replacer.
+* `icon_name_replacer` &#8594; Put specific word that you want to repalce.
+
+_<p>Here an example</p>_
+
+You want to remove word `app_` or replace word `app_` with `(blank)`.
+```xml
+<string-array name="icon_name_replacer">
+    <!-- Word "app_" will be replaced with "" -->
+    <item>app_,</item>
+</string-array>
+```
+
+**Format:** Word that you want to repalce + ,(comma) + Word that you want to replace with
+
+## 7. Apex Launcher Settings
 Open `apex_settings.xml` inside values folder.
 * `drawer_background_color` &#8594; App drawer background color. Format with Hex color codes, `#aarrggbb`.
 <br>`aa` &#8594; Alpha
@@ -133,7 +152,7 @@ Open `apex_settings.xml` inside values folder.
 <br>`gg` &#8594; Green
 <br>`bb` &#8594; Blue
 
-<p>I'm not sure about the rest
+I'm not sure about the rest
 
 * `drawer_icon_dark`
 * `drawer_icon_text_color`
@@ -145,5 +164,5 @@ Open `apex_settings.xml` inside values folder.
 * `drawer_tab_text_color`
 * `drawer_text_color`
 
-## 7. Frequently Asked Questions
+## 8. Frequently Asked Questions
 You can add more question and answer for FAQs, open `dashboard_faqs.xml` inside values folder.
