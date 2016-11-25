@@ -4,10 +4,10 @@ These are several tools provided by CandyBar to help you creating icon pack for 
 ## Icons Builder
 You can build icon list using Icons Builder. Icons Builder will convert `*.png` file into `drawable.xml` and `arrays.xml`. You can get Icons Builder from [here](https://github.com/danimahardhika/candybar-library/tree/master/tools).
 
-* How to Use Icons Builder
-* Create Category for Icons
-* Sort Category
-* Generate `arrays.xml`
+* [How to Use Icons Builder](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#how-to-use-icons-builder)
+*[ Create Category for Icons](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#create-category-for-icons)
+* [Sort Category](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#sort-category)
+* [Generate `arrays.xml`](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#generate-arraysxml)
 
 #### How to use Icons Builder
 1. Download `IconsBuilder.jar`, open it from your PC or laptop. Then you will see CandyBar Icons Builder window like image below.
