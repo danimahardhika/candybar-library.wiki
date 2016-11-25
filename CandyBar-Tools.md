@@ -27,7 +27,7 @@ Put `*.png` files inside another folder as category. Select all folders, drag an
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5Q0VNdkpMakl2Tlk" width="420" align="middle"></p>
 
 #### Sort Category
-Just put number infront of category folder.
+Just put number infront of category folder without space.
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5Q2dydy1RNDVQcjg" width="420" align="middle"></p>
 
 #### Generate `arrays.xml`
