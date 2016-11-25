@@ -21,5 +21,15 @@ You can build icon list using Icons Builder. Icons Builder will convert `*.png` 
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5UXhUX2pCUm5YMGM" width="420" align="middle"></p>
 
 #### Create Category for Icons
-Put `*.png` files inside another folder as category. Select all folders, drag and drop to CandyBar Icons Builder window.
+Put `*.png` files inside another folder as category. Select all folders, drag and drop to CandyBar Icons Builder window then click "Generate".
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5SE1heVZUZkhJeG8" width="420" align="middle"></p>
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5WFc3VWxCVktZVUE" width="420" align="middle"></p>
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5Q0VNdkpMakl2Tlk" width="420" align="middle"></p>
+
+#### Sort Category
+Just put number infront of category folder.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5Q2dydy1RNDVQcjg" width="420" align="middle"></p>
+
+#### Generate `arrays.xml`
+Check "arrays.xml" on top of CandyBar Icons Builder window.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5TUlTcS1LX1liTnM" width="420" align="middle"></p>
