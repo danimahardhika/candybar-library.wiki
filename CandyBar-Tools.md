@@ -1,5 +1,5 @@
 These are several tools provided by CandyBar to help you creating icon pack for Android.
-<br>1. [Icons Builder](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#icons-builder)
+<br>1. [Icons Builder](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#1-icons-builder)
 <br>2. Appfilter Cleaner (Coming soon)
 <br>3. Appfilter Converter (Coming soon)
 
