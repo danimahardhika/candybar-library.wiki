@@ -1,7 +1,7 @@
 These are several tools provided by CandyBar to help you creating icon pack for Android.
 * [Icons Builder](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#icons-builder)
 
-## Icons Builder
+## 1. Icons Builder
 You can build icon list using Icons Builder. Icons Builder will convert `*.png` file into `drawable.xml` and `arrays.xml`. You can get Icons Builder from [here](https://github.com/danimahardhika/candybar-library/tree/master/tools).
 
 * [How to Use Icons Builder](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#how-to-use-icons-builder)
