@@ -35,3 +35,18 @@ Just put number infront of category folder without space.
 #### Generate `arrays.xml`
 Check "arrays.xml" on top of CandyBar Icons Builder window.
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5TUlTcS1LX1liTnM" width="420" align="middle"></p>
+
+## 2. Appfilter Cleaner
+You can use Appfilter Cleaner to remove duplicate activity or activity that doesn't have icon in appfilter.xml. You can get Icons Builder from [here](https://github.com/danimahardhika/candybar-library/tree/master/tools).
+
+#### How to Use Appfilter Cleaner
+1. Download `AppfilterCleaner.jar`, open it from your PC or laptop. Then you will see CandyBar Appfilter Cleaner window like image below.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5RXlHUlpOZVN3ams" width="420" align="middle"></p>
+2. Click browse to select appfilter.xml **(1)**, folder contains all icons **(2)**, and output for cleaned appfilter.xml **(3)**.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5U2lpVGVyYjI5Q0E" width="420" align="middle"></p>
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5VDJqaFJtTlAzUjg" width="420" align="middle"></p>
+<p align="center"><b>You can use categorized icons for folder contains all icons<b/></p>
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5Q3RQbnBwTnYyN0U" width="420" align="middle"></p>
+<p align="center"><b>Or put all icons inside one folder<b/></p>
+3. Click "Clean Appfilter" to begin cleaning. You can see which activity removed and why inside log box.
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5bnZWeUJlRVhDVzQ" width="420" align="middle"></p>
