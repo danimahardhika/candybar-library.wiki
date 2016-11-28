@@ -37,7 +37,7 @@ Check "arrays.xml" on top of CandyBar Icons Builder window.
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5TUlTcS1LX1liTnM" width="420" align="middle"></p>
 
 ## 2. Appfilter Cleaner
-You can use Appfilter Cleaner to remove duplicate activity or activity that doesn't have icon in appfilter.xml. You can get Icons Builder from [here](https://github.com/danimahardhika/candybar-library/tree/master/tools).
+You can use Appfilter Cleaner to remove duplicate activity or activity that doesn't have icon in appfilter.xml. You can get Appfilter Cleaner from [here](https://github.com/danimahardhika/candybar-library/tree/master/tools).
 
 #### How to Use Appfilter Cleaner
 1. Download `AppfilterCleaner.jar`, open it from your PC or laptop. Then you will see CandyBar Appfilter Cleaner window like image below.
