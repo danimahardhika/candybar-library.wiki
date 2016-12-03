@@ -27,6 +27,14 @@ Open `colors.xml` inside values folder.
 * `toolbarIcon` &#8594; **(3)**. Since release [**1.0.7**](https://github.com/danimahardhika/candybar-library/releases/tag/1.0.7) `home_title` and `home_subtitle` color changed to `homeTitle`.
 * `toolbarIconDark` &#8594; `toolbarIcon` for dark theme.
 
+#### Toolbar Search
+* `searchToolbar` &#8594; Search background color.
+* `searchToolbarDark` &#8594; `searchToolbar` for dark theme.
+* `searchToolbarIcon` &#8594; Search icon color.
+* `searchToolbarIconDark` &#8594; `searchToolbarIcon` for dark theme.
+* `searchToolbarHintText` &#8594; Search hint text color.
+* `searchToolbarHintTextDark` &#8594; `searchToolbarHintText` for dark theme.
+
 #### Home
 * `homeTitle`
 * `homeTitleDark` &#8594; `homeTitle` for dark theme.
