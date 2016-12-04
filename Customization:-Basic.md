@@ -36,6 +36,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `navigation_view_header` &#8594; Navigation drawer header image, you can use drawable or image url. If you don't want to show image just set to empty `<string name="navigation_view_header"></string>`.
 * `navigation_view_header_height` &#8594; Navigation drawer header image height.
 * `navigation_view_header_title` &#8594; Text on navigation drawer header. If you don't want to show text just set to empty `<string name="navigation_view_header_title"></string>`.
+* `navigation_view_width` &#8594; Navigation drawer width, defulat is `300dp`.
 
 #### Icon Request
 
@@ -147,7 +148,7 @@ Take a look inside `mipmap-` folder. Replace `icon.png` with your own icon.
 ## 5. Changelog
 Open `changelog.xml` inside values folder, changelog support html formatting.
 
-* `changelog_date` &#8594; Version date, will be shown below version number in changelog dialog. If you don't want to show data, just set `changelog_date` to empty `<string name="changelog_date"></string>`.
+* `changelog_date` &#8594; Version date, will be shown below version number in changelog dialog. If you don't want to show date, just set `changelog_date` to empty `<string name="changelog_date"></string>`.
 * `changelog` &#8594; Your changelog. Support html formatting.
 <br>`<b>Text</b>` &#8594; **Bold text**
 <br>`<i>Text</i>` &#8594; _Italic text_
