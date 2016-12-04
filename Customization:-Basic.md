@@ -36,7 +36,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `navigation_view_header` &#8594; Navigation drawer header image, you can use drawable or image url. If you don't want to show image just set to empty `<string name="navigation_view_header"></string>`.
 * `navigation_view_header_height` &#8594; Navigation drawer header image height.
 * `navigation_view_header_title` &#8594; Text on navigation drawer header. If you don't want to show text just set to empty `<string name="navigation_view_header_title"></string>`.
-* `navigation_view_width` &#8594; Navigation drawer width, defulat is `300dp`.
+* `navigation_view_width` &#8594; Navigation drawer width, default is `300dp`.
 
 #### Icon Request
 
@@ -105,7 +105,7 @@ private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 ## 3. Dashboard Icons
 Open `dashboard_icons.xml` inside values folder. Place your icon, `*.png` files, inside `drawable-nodpi` folder.
 
-* ~~`enable_global_icon_search` &#8594; `(true)` Use global icons search. `(false)` Icons search only for specific section.~~ Since release [1.3.0](https://github.com/danimahardhika/candybar-library/releases/tag/1.3.0) global icons search will be used as default.
+* ~~`enable_global_icon_search` &#8594; `(true)` Use global icons search. `(false)` Icons search only for specific section.~~ Since release [**1.3.0**](https://github.com/danimahardhika/candybar-library/releases/tag/1.3.0) global icons search will be used as default.
 
 * `icon_thumb_size` &#8594; Icon size.
 * `icon_picker_column_width` &#8594; Icon column width. Icon size + 32dp.
