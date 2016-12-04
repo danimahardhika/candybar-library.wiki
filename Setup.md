@@ -4,7 +4,7 @@ First you need to download sample project from <a href="https://github.com/danim
 ## **2. Import Project to Android Studio**
 Copy `candybar-sample-master.zip` to your Android Studio Project folder, then extract it. After that you will see `candybar-sample-master` folder, rename it to your icon pack project name. You may want to delete `candybar-sample-master.zip`.
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5d3YwTmZfWVE0bDg" width="600" align="middle"></p>
-Open Android Studio, choose **File - New - Import project** or **Import project (Eclipse ADT, Gradle, etc.)**.
+Open Android Studio, choose **File - New - Import project** or **Import project (Eclipse ADT, Gradle, etc.)**. Choose your project folder, from example on image above my project name is `MyIconPack`.
 
 ## **3. Rename Project Package Name**
 Take a look at Project Navigation on left side of Android Studio, expand **app** -> expand **java** -> expand `com.material.dashboard.candybar.sample`.
