@@ -2,6 +2,9 @@
 ## 1. Dashboard Colors
 Open `colors.xml` inside values folder.
 
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXFzMk05M0xoZWc" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5a1RpQ3RpVVg0Qjg" width="220" align="middle"></p>
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5YmNacHdvM0NJSk0" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5U1pyd2k2SG5hVWs" width="220" align="middle"> </p>
+
 * `colorPrimary` &#8594; **(1)**. `colorPrimary` will be used as background for `home_image`, `navigation_view_header`, and `about_image` when you set them to empty.
 * `colorPrimaryDark` &#8594; **(2)**. On Android M, status bar icon color automatically changed based on `colorPrimaryDark` color. `#C0C0C0` - `#FFFFFF` will be marked as light, status bar icon color will be set to dark (black). Other than that color, status bar icon color will be set to light (white).
 * `colorAccent` &#8594; **(8)**
@@ -72,9 +75,6 @@ Open `colors.xml` inside values folder.
 #### Wallpaper Preview
 * `wallpaperStatusBar` &#8594; Wallpaper preview status bar color.
 * `wallpaperToolbar` &#8594; Wallpaper preview toolbar color.
-
-<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXFzMk05M0xoZWc" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5a1RpQ3RpVVg0Qjg" width="220" align="middle"></p>
-<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5YmNacHdvM0NJSk0" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5U1pyd2k2SG5hVWs" width="220" align="middle"> </p>
 
 ## 2. Navigation Drawer Icons
 * `ic_drawer_home.png` &#8594; Home
