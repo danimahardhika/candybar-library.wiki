@@ -118,6 +118,7 @@ Those are icon name for home features. If you want to replace the icon, create i
 * `ic_launcher_lucid.png` &#8594; Lucid Launcher
 * `ic_launcher_mini.png` &#8594; Mini Launcher
 * `ic_launcher_next.png` &#8594; Next Launcher
+* `ic_launcher_nougat.png` &#8594; Nougat Launcher
 * `ic_launcher_nova.png` &#8594; Nova Launcher
 * `ic_launcher_s.png` &#8594; S Launcher
 * `ic_launcher_smart.png` &#8594; Smart Launcher
