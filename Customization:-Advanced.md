@@ -175,3 +175,14 @@ I'm not sure about the rest
 
 ## 8. Frequently Asked Questions
 You can add more question and answer for FAQs, open `dashboard_faqs.xml` inside values folder.
+
+## 9. Splash Screen Text
+Copy and paste this 
+```xml 
+<string name="candybar_material_dashboard">CandyBar Material Dashboard</string>
+``` 
+to `dashboard_strings.xml`. Replace "CandyBar Material Dashboard" with your own text. If you don't want to show it, just set to empty. 
+```xml
+<string name="candybar_material_dashboard"></string>
+```
+But I will be grateful if you not change the text.
