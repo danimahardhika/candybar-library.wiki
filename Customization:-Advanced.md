@@ -181,7 +181,13 @@ Copy and paste this
 ```xml 
 <string name="candybar_material_dashboard">CandyBar Material Dashboard</string>
 ``` 
-to `dashboard_strings.xml`. Replace "CandyBar Material Dashboard" with your own text. If you don't want to show it, just set to empty. 
+to `dashboard_strings.xml`. Replace "CandyBar Material Dashboard" with your own text. 
+_<p>Here an example</p>_
+```xml
+<string name="candybar_material_dashboard">My Own Text</string>
+```
+
+If you don't want to show it, just set to empty. 
 ```xml
 <string name="candybar_material_dashboard"></string>
 ```
