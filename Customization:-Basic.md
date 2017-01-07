@@ -24,8 +24,8 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 
 #### Home
 * `enable_quick_apply` &#8594; Quick apply icon pack to default launcher. `(true)` Enable quick apply. `(false)` Disable quick apply.
-* `home_title` &#8594; Text on home image.
-* `home_subtitle` &#8594; Text on home image below `home_title`.
+* `home_title` &#8594; Text below home image
+* `home_subtitle` &#8594; Text below `home_title`.
 * `home_image` &#8594; Home image, you can use drawable or image url for home image. If you don't want to show image just set to empty `<string name="home_image"></string>`.
 * `home_image_height` &#8594; `home_image` height.
 * `home_description` &#8594; Description below home image. If you don't want to show description just set this to empty `<string name="home_description"></string>`.
@@ -54,9 +54,10 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 
 **NOTE:** Your wallpaper format **MUST** be `*.jpeg` or `*.jpg`.
 
-* `wallpaper_update_every_days` &#8594; Auto update wallpaper library. After cloud wallpapers loaded, wallpapers will be saved in database. After that rather than loading cloud wallpapers from json, dashboard will load wallpapers from database. After the value of `wallpaper_update_every_days` days, wallpaper library will be automatically refreshed without swipe down to refresh when user open wallpapers section.
+* `enable_wallpaper_download` &#8594; `(true)` User able to download wallpaper. `(false)` User not able to download wallpaper, but user still able to apply wallpaper from dashboard.
 * `card_wallpaper_auto_generated_color` &#8594; `(true)` Wallpaper card background color will be generated automatically based on wallpaper vibrant color. `(false)` Wallpaper card background will remain white or dark grey depends on theme used, light or dark.
 * `wallpaper_show_name_author` &#8594; `(true)` Show name and author below wallpaper. `(false)` Hide name and author below wallpaper.
+* `wallpaper_grid_preview_quality` &#8594; Set wallpapers grid preview image quality. Higher value means higher quality.
 
 #### About
 * `about_image` &#8594; About header image, you can use drawable or image url for about header image. If you don't want to show image just set to empty `<string name="about_image"></string>`.
