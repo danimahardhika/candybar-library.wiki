@@ -191,4 +191,3 @@ If you don't want to show it, just set to empty.
 ```xml
 <string name="candybar_material_dashboard"></string>
 ```
-But I will be grateful if you not change the text.
