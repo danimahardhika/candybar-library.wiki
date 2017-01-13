@@ -112,6 +112,7 @@ Open `dashboard_icons.xml` inside values folder. Place your icon, `*.png` files,
 * `icon_picker_column_width` &#8594; Icon column width. Icon size + 32dp.
 * `show_icon_name` &#8594; `(true)` Show icon name below icon. `(false)` Hide icon name below icon.
 * ~~`icon_sections` &#8594; Sections title.~~ Since release [**1.0.7**](https://github.com/danimahardhika/candybar-library/releases/tag/1.0.7) dashboard will read icons from `drawable.xml` same as Nova Launcher. Dashboard will sort icons alphabetically, you don't need to sort it manually.
+* `enable_icons_sort` &#8594; `(true)` Dashboard will sort icon list from `drawable.xml` alphabetically. `(false)` Dashboard will leave icon list from `drawable.xml` as it is. By disabling this, icons section will load faster. You can use [CandyBar Icons Builder](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#1-icons-builder) to generate `drawable.xml` that already sorted.
 
 ## 4. Icon Pack Related
 Open `dashboard_icon_pack.xml` inside values folder.
