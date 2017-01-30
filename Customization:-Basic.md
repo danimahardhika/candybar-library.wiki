@@ -18,8 +18,8 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `ic_muzei.png` &#8594; Muzei art source icon located in drawable-xxxhdpi folder. Replace it with your own icon.
 
 #### Splash Screen
-* `use_splash_screen` &#8594; `(true)` Show splash screen when the app opened. `(false)` Don't show splash screen when the app opened.
-* `splash_screen_duration` &#8594; Duration of splash screen in milliseconds. If splash screen disabled `(use_splash_screen = false)` just ignore this option.
+* ~~`use_splash_screen` &#8594; `(true)` Show splash screen when the app opened. `(false)` Don't show splash screen when the app opened.~~ Since release [**1.6.0**](https://github.com/danimahardhika/candybar-library/releases/tag/1.6.0) splash screen will be used by default.
+* ~~`splash_screen_duration` &#8594; Duration of splash screen in milliseconds. If splash screen disabled `(use_splash_screen = false)` just ignore this option.~~
 * `ic_splash_screen.png` &#8594; Splash screen icon located in `drawable-nodpi` folder. Replace it with your own icon.
 
 #### Home
