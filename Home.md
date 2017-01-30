@@ -6,8 +6,8 @@ Welcome to the CandyBar wiki.
 3. [Customization: Advanced](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Advanced) &#8594; Optional
 
 ### Others
-* (InApp-Purchase)[https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase]
-* (How to Update)[https://github.com/danimahardhika/candybar-library/wiki/How-to-Update]
-* (How to Migrate from Another Dashboard)[https://github.com/danimahardhika/candybar-library/wiki/How-to-Migrate-From-Another-Dashboard]
+* [InApp-Purchase](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase)
+* [How to Update](https://github.com/danimahardhika/candybar-library/wiki/How-to-Update)
+* [How to Migrate from Another Dashboard](https://github.com/danimahardhika/candybar-library/wiki/How-to-Migrate-From-Another-Dashboard)
 * [How to Create Launch by Quixery Launcher Theme](https://github.com/danimahardhika/candybar-library/wiki/How-to-Create-Launch-by-Quixery-Launcher-Theme)
-* (CandyBar Tools)[https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools]
+* [CandyBar Tools](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools)
