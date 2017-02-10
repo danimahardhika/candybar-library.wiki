@@ -9,4 +9,5 @@ Welcome to the CandyBar wiki.
 * [InApp-Purchase](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase)
 * [How to Update](https://github.com/danimahardhika/candybar-library/wiki/How-to-Update)
 * [How to Migrate from Another Dashboard](https://github.com/danimahardhika/candybar-library/wiki/How-to-Migrate-From-Another-Dashboard)
+* [List of Supported Launcher](https://github.com/danimahardhika/candybar-library/wiki/List-of-Supported-Launcher)
 * [CandyBar Tools](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools)
