@@ -91,19 +91,7 @@ Those are icon name for navigation drawer icons. If you want to replace the icon
 
 **NOTE:** You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
 
-## 3. Home Features Icons
-* `ic_features_icons.png` &#8594; Feature number of icons
-* `ic_features_quality.png` &#8594; Feature icons quality
-* `ic_features_wallpapers.png` &#8594; Feature wallpapers
-* `ic_features_muzei.png` &#8594; Feature Muzei Live Wallpaper
-* `ic_features_launchers.png` &#8594; Feature supported launchers
-* `ic_features_others.png` &#8594; Feature other
-
-Those are icon name for home features. If you want to replace the icon, create image `.png` format with `114 x 114` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
-
-**NOTE:** You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
-
-## 4. Launcher Icons
+## 3. Launcher Icons
 * `ic_launcher_action.png` &#8594; Action Launcher
 * `ic_launcher_adw.png` &#8594; ADW Launcher
 * `ic_launcher_apex.png` &#8594; Apex Launcher
@@ -127,11 +115,13 @@ Those are icon name for home features. If you want to replace the icon, create i
 * `ic_launcher_s.png` &#8594; S Launcher
 * `ic_launcher_smart.png` &#8594; Smart Launcher
 * `ic_launcher_solo.png` &#8594; Solo Launcher
+* `ic_launcher_v.png` &#8594; V Launcher
 * `ic_launcher_zenui.png` &#8594; ZenUI Launcher
+* `ic_launcher_zero.png` &#8594; Zero Launcher
 
-Those are icon name for launchers. If you want to replace the icon, create image `.png` format with `192 x 192` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
+Those are icon name for launchers. If you want to replace the icon, create image `.png` format with `256 x 256` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
 
-## 5. Dashboard Font
+## 4. Dashboard Font
 Default font used is Roboto. If you want to change it, create folder inside `assets` folder named `fonts`. You will need 3 types of font for regular, medium, and bold.
 * `Font-Bold.ttf` &#8594; Bold font
 * `Font-Medium.ttf` &#8594; Medium font
@@ -140,7 +130,7 @@ Default font used is Roboto. If you want to change it, create folder inside `ass
 
 Rename your font exactly same as font name provided above. Copy to `fonts` folder inside `assets` folder.
 
-## 6. Exclude Certain Name Inside Icons Preview
+## 5. Exclude Certain Name Inside Icons Preview
 Open `dashboard_icon_name_replacer.xml` inside values folder.
 * `enable_icon_name_replacer` &#8594; `(true)` Enable icon name replacer. `(false)` Disable icon name replacer.
 * `icon_name_replacer` &#8594; Put specific word that you want to repalce.
@@ -157,7 +147,7 @@ You want to remove word `app_` or replace word `app_` with `(blank)`.
 
 **Format:** Word that you want to repalce + ,(comma) + Word that you want to replace with
 
-## 7. Apex Launcher Settings
+## 6. Apex Launcher Settings
 Open `apex_settings.xml` inside values folder.
 * `drawer_background_color` &#8594; App drawer background color. Format with Hex color codes, `#aarrggbb`.
 <br>`aa` &#8594; Alpha
@@ -177,21 +167,21 @@ I'm not sure about the rest
 * `drawer_tab_text_color`
 * `drawer_text_color`
 
-## 8. Frequently Asked Questions
+## 7. Frequently Asked Questions
 You can add more question and answer for FAQs, open `dashboard_faqs.xml` inside values folder.
 
-## 9. Splash Screen Text
+## 8. Splash Screen Text
 Copy and paste this 
 ```xml 
-<string name="candybar_material_dashboard">CandyBar Material Dashboard</string>
+<string name="splash_screen_title">CandyBar Material Dashboard</string>
 ``` 
-to `dashboard_strings.xml`. Replace "CandyBar Material Dashboard" with your own text. 
+to `dashboard_configurations.xml`. Replace "CandyBar Material Dashboard" with your own text. 
 _<p>Here an example</p>_
 ```xml
-<string name="candybar_material_dashboard">My Own Text</string>
+<string name="splash_screen_title">My Own Text</string>
 ```
 
 If you don't want to show it, just set to empty. 
 ```xml
-<string name="candybar_material_dashboard"></string>
+<string name="splash_screen_title"></string>
 ```
