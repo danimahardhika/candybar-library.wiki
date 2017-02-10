@@ -23,13 +23,11 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `ic_splash_screen.png` &#8594; Splash screen icon located in `drawable-nodpi` folder. Replace it with your own icon.
 
 #### Home
-* `enable_quick_apply` &#8594; Quick apply icon pack to default launcher. `(true)` Enable quick apply. `(false)` Disable quick apply.
+* `~~enable_quick_apply` &#8594; Quick apply icon pack to default launcher. `(true)` Enable quick apply. `(false)` Disable quick apply.~~ Removed in release [**2.0.0**](https://github.com/danimahardhika/candybar-library/releases/tag/2.0.0_
 * `home_title` &#8594; Text below home image
 * `home_subtitle` &#8594; Text below `home_title`.
 * `home_image` &#8594; Home image, you can use drawable or image url for home image. If you don't want to show image just set to empty `<string name="home_image"></string>`.
-* `home_image_height` &#8594; `home_image` height.
 * `home_description` &#8594; Description below home image. If you don't want to show description just set this to empty `<string name="home_description"></string>`.
-* `home_features` &#8594; Icon pack features.
 * `google_play_dev` &#8594; Link to google play store developer. If you don't want to show this just set to empty `<string name="google_play_dev"></string>`.
 
 #### Navigation Drawer
@@ -70,6 +68,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `about_link_1_url` &#8594; Link 1 url, you can set url freely, just put the url here.
 * `about_link_2_title` &#8594; Link 2 text. Link 2 is optional.
 * `about_link_2_url` &#8594; Link 2 url, you can set url freely, just put the url here. If you don't want to show link 2, just set `about_link_2_url` to empty `<string name="about_link_2_url"></string>`.
+* `show_contributors_dialog` &#8594; Show contributors dialog inside about section. Take a look inside `values/xml/contributors.xml` to add contributors.
 
 #### Donation
 * `enable_donation` &#8594; `(true)` Enable and show donation in navigation drawer. `(false)` Disable and hide donation in navigation drawer.
