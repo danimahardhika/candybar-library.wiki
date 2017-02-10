@@ -15,7 +15,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `muzei_art_source_name` &#8594; Muzei Live Wallpaper art source name.
 * `muzei_art_source_desc` &#8594; Muzei Live Wallpaper art source description.
 * `muzei_color` &#8594; Muzei Live Wallpaper art source color.
-* `ic_muzei.png` &#8594; Muzei art source icon located in drawable-xxxhdpi folder. Replace it with your own icon.
+* `ic_muzei_logo.png` &#8594; Muzei art source icon located in drawable-xxxhdpi folder. Replace it with your own icon.
 
 #### Splash Screen
 * ~~`use_splash_screen` &#8594; `(true)` Show splash screen when the app opened. `(false)` Don't show splash screen when the app opened.~~ Since release [**1.6.0**](https://github.com/danimahardhika/candybar-library/releases/tag/1.6.0) splash screen will be used by default.
