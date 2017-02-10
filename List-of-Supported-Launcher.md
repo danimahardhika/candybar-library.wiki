@@ -35,3 +35,5 @@
 ### Partial Compatible
 1. [+HOME](https://play.google.com/store/apps/details?id=jp.co.a_tm.android.launcher) &#8594; Only support +HOME icon picker, need to apply icon manually (Tap and hold then edit)
 2. [Turbo Launcher](https://play.google.com/store/apps/details?id=com.phonemetra.Turbo.Launcher) &#8594; Only support Turbo Launcher icon picker, need to apply icon manually (Tap and hold then edit)
+
+**NOTE:** I have done some testing by myself for launcher listed above, there might be more supported launcher which hasn't been tested yet.
