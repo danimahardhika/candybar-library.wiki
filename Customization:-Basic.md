@@ -38,7 +38,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 
 #### Icon Request
 
-**NOTE:** Icon request reads `appfilter.xml` from `assets` folder.
+**NOTE:** Icon request reads `appfilter.xml` from `xml` folder.
 
 * `enable_icon_request` &#8594; `(true)` Enable regular icon request. `(false)` Disable regular icon request.
 * `enable_icon_request_limit` &#8594; `(true)` Enable regular icon request limit. `(false)` Disable regular icon request limit.
