@@ -31,6 +31,7 @@
 2. [Evie Launcher](https://play.google.com/store/apps/details?id=is.shortcut)
 3. [ASAP Launcher](https://play.google.com/store/apps/details?id=com.citc.asap)
 4. [Cobo Launcher](https://play.google.com/store/apps/details?id=app.cobo.launcher)
+5. [Line Launcher](https://play.google.com/store/apps/details?id=com.campmobile.launcher)
 
 ### Partial Compatible
 1. [+HOME](https://play.google.com/store/apps/details?id=jp.co.a_tm.android.launcher) &#8594; Only support +HOME icon picker, need to apply icon manually (Tap and hold then edit)
