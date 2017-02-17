@@ -67,8 +67,6 @@ Open `colors.xml` inside values folder.
 * `primaryTextDark` &#8594; `primaryText` for dark theme.
 * `secondaryText` &#8594; **(7)**
 * `secondaryTextDark` &#8594; `secondaryText` for dark theme.
-* `hintText` &#8594; **(13)**
-* `hintTextDark` &#8594; `hintText` for dark theme.
 * `dividerList` &#8594; **(6)**
 * `dividerListDark` &#8594; `dividerList` for dark theme.
 
@@ -92,6 +90,7 @@ Those are icon name for navigation drawer icons. If you want to replace the icon
 **NOTE:** You only need to create 1 icon for each with white color. CandyBar will recolor it based on color provided in `colors.xml`.
 
 ## 3. Launcher Icons
+* `ic_launcher_abc.png` &#8594; ABC Launcher
 * `ic_launcher_action.png` &#8594; Action Launcher
 * `ic_launcher_adw.png` &#8594; ADW Launcher
 * `ic_launcher_apex.png` &#8594; Apex Launcher
