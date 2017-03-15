@@ -1,10 +1,12 @@
-<p><b>NOTE:</b> <i>Customization <b>mostly</b> related to dashboard, not Icon Pack.</i></p>
+**NOTE:** __Customization__ **mostly** related to dashboard, not Icon Pack.
+
 Files that you need to see:
-<br>1. [`dashboard_configurations.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#1-dashboard-configurations)
-<br>2. [`License.java`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#2-license-checker-donation-and-premium-request)
-<br>3. [`dashboard_icons.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#3-dashboard-icons)
-<br>4. [`dashboard_icon_pack.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#4-icon-pack-related)
-<br>5. [`changelog.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#5-changelog)
+
+1. [`dashboard_configurations.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#1-dashboard-configurations)
+2. [`License.java`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#2-license-checker-donation-and-premium-request)
+3. [`dashboard_icons.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#3-dashboard-icons)
+4. [`dashboard_icon_pack.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#4-icon-pack-related)
+5. [`changelog.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#5-changelog)
 
 ## 1. Dashboard Configurations
 Open `dashboard_configurations.xml` inside values folder, there will be a lot of options to configure the dashboard.
@@ -25,16 +27,21 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 #### Home
 * ~~`enable_quick_apply` &#8594; Quick apply icon pack to default launcher. `(true)` Enable quick apply. `(false)` Disable quick apply.~~ Removed in release [**2.0.0**](https://github.com/danimahardhika/candybar-library/releases/tag/2.0.0)
 * `home_title` &#8594; Text below home image
-* `home_subtitle` &#8594; Text below `home_title`.
 * `home_image` &#8594; Home image, you can use drawable or image url for home image. If you don't want to show image just set to empty `<string name="home_image"></string>`.
+
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5UlpSb0pkQ0VsRFE" width="400" align="middle"></p>
+<p align="center">Home image should have 16:9 aspect ratio</p>
+
 * `home_description` &#8594; Description below home image. If you don't want to show description just set this to empty `<string name="home_description"></string>`.
 * `google_play_dev` &#8594; Link to google play store developer. If you don't want to show this just set to empty `<string name="google_play_dev"></string>`.
 
 #### Navigation Drawer
 * `navigation_view_header` &#8594; Navigation drawer header image, you can use drawable or image url. If you don't want to show image just set to empty `<string name="navigation_view_header"></string>`.
-* `navigation_view_header_height` &#8594; Navigation drawer header image height.
+
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5MVRUQUxkNFk4N0U" width="400" align="middle"></p>
+<p align="center">Navigation view header should have 4:3 aspect ratio</p>
+
 * `navigation_view_header_title` &#8594; Text on navigation drawer header. If you don't want to show text just set to empty `<string name="navigation_view_header_title"></string>`.
-* `navigation_view_width` &#8594; Navigation drawer width, default is `300dp`.
 
 #### Icon Request
 
@@ -59,6 +66,10 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 
 #### About
 * `about_image` &#8594; About header image, you can use drawable or image url for about header image. If you don't want to show image just set to empty `<string name="about_image"></string>`.
+
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXhqMHh4X1hROFE" width="400" align="middle"></p>
+<p align="center">About image should have 16:7 aspect ratio</p>
+
 * `about_profile_image` &#8594; Profile image on about header, you can use drawable or image url for profile image.
 * `about_title` &#8594; Text below `about_profile_image`.
 * `about_desc` &#8594; Text below `about_title`.
@@ -78,20 +89,25 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 <br>But if you enable one of them, License Checker, Donation, Premium Request or three of them, you need to open `License.java` inside `licenses` package. 
 
 * `private static final boolean ENABLE_LICENSE_CHECKER` &#8594; `(true)` Enable license checker. `(false)` Disable license checker.
-* `private static final byte[] SALT` &#8594; Random bytes. For easy way you can go to this site <a href="https://www.random.org/strings/">www.random.org</a>. 
-<br>1. Set generate **20** random strings. 
-<br>2. Each string should be **2** character long. 
-<br>3. Check **numeric digit (0-9)**. 
-<br>4. Choose **each string should be unique**
-<br>5. Get string
-<p>_Here an example_</p>
+* `private static final byte[] SALT` &#8594; Random bytes. For easy way you can go to this site [www.random.org](https://www.random.org/strings/) 
+
+1. Set generate **20** random strings. 
+2. Each string should be **2** character long. 
+3. Check **numeric digit (0-9)**. 
+4. Choose **each string should be unique**
+5. Get string
+
+_Here an example_
+
 ```java
 private static final byte[] SALT = new byte[] {
     66, 57, 94, 14, 05, 33, 22, 55, 10, 48, 90, 45, 40, 02, 36, 88, 76, 71, 86, 51
 };
 ````
 * `private static final String LICENSE_KEY` &#8594; You can get your license key from Google Developer Console. Open your app, choose **Services & APIs**, you will see your license key there.
-<p>_Here an example_</p>
+
+_Here an example_
+
 ```java
 private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 ```
@@ -100,7 +116,7 @@ private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 * `private static final InAppBilling[] PREMIUM_REQUEST_PRODUCTS` &#8594; Premium request InApp Product Id and Premium request count.
 * `private static final InAppBilling[] DONATION_PRODUCT` &#8594; Donation InApp Product Id.
 
-**<p>More info about InApp-Purchase can be found [here](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase).<p>**
+**More info about InApp-Purchase can be found [here](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase).**
 
 ## 3. Dashboard Icons
 Open `dashboard_icons.xml` inside values folder. Place your icon, `*.png` files, inside `drawable-nodpi` folder.
