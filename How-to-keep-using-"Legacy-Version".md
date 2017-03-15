@@ -9,7 +9,7 @@ Like I already said above, yes it is. But for long term period it's better to us
 
 ## How can I use legacy version?
 1. Setup normally
-2. Once you're done, replace `dashboard_configurations.xml` and `colors.xml` with this one.
+2. Once you're done, replace `dashboard_configurations.xml` and `colors.xml` with [this one](https://github.com/danimahardhika/candybar-library/tree/master/legacy).
 3. Open module:app `build.gradle`, change CandyBar version to `2.0.6`, something like this `compile 'com.github.danimahardhika.candybar-library:core:2.0.6'`.
 4. Sync project with gradle files
 
