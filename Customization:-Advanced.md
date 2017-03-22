@@ -59,6 +59,8 @@ Open `colors.xml` inside values folder.
 * `primaryTextDark` &#8594; `primaryText` for dark theme
 * `secondaryText` &#8594; **4**
 * `secondaryTextDark` &#8594; `secondaryText` for dark theme
+* `dividerList` &#8594; **7**
+* `dividerListDark` &#8594; `dividerList` for dark theme
 
 #### Fast Scroll
 * `fastScrollHandle` &#8594; **19**
