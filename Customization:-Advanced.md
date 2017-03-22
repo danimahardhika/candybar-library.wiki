@@ -3,77 +3,27 @@
 ## 1. Dashboard Colors
 Open `colors.xml` inside values folder.
 
-<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXFzMk05M0xoZWc" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5a1RpQ3RpVVg0Qjg" width="220" align="middle"></p>
-<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5YmNacHdvM0NJSk0" width="220" align="middle"> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5U1pyd2k2SG5hVWs" width="220" align="middle"> </p>
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5RmRValRYajhFRU0" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5SlI2aldMenVqYnM" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5R01hT2NoNDNJaUU" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5QUpOZmpPUURoQkk" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5aUp6b29lSHk2YVE" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5c0p3Vkxubm94WDQ" width="440" align="middle"/></p>
 
-* `colorPrimary` &#8594; **(1)**. `colorPrimary` will be used as background for `home_image`, `navigation_view_header`, and `about_image` when you set them to empty.
-* `colorPrimaryDark` &#8594; **(2)**. On Android M, status bar icon color automatically changed based on `colorPrimaryDark` color. `#C0C0C0` - `#FFFFFF` will be marked as light, status bar icon color will be set to dark (black). Other than that color, status bar icon color will be set to light (white).
-* `colorAccent` &#8594; **(8)**
-* `darkColorPrimary` &#8594; `colorPrimary` for dark theme.
-* `darkColorPrimaryDark` &#8594; `colorPrimaryDark` for dark theme.
-* `darkColorAccent` &#8594; `colorAccent` for dark theme.
-
+* `colorPrimary` &#8594; **2**
+* `colorPrimaryDark` &#8594; **1**
+* `colorAccent` &#8594; **6**
+* `darkColorPrimary` &#8594; `colorPrimary` for dark theme
+* `darkColorPrimaryDark` &#8594; `colorPrimaryDark` for dark theme
+* `darkColorAccent` &#8594; `colorAccent` for dark theme
+* `navigationBar` &#8594; **11**
+* `navigationBarDark` &#8594; `navigationBar` for dark theme
 #### Splash Screen
-* `splashColor` &#8594; Splash screen background color.
-
-#### Navigation Drawer
-* `navigationViewTitle` &#8594; **(10)**
-* `navigationViewTitleBack` &#8594; **(9)**
-* `navigationViewText` &#8594; **(12)**
-* `navigationViewTextDark` &#8594; `navigationViewText` for dark theme.
-* `navigationViewTextSelected` &#8594; **(11)**
-* `navigationViewTextSelectedDark` &#8594; `navigationViewTextSelected` for dark theme.
-
-#### Swipe Refresh
-* `swipeRefresh` &#8594; Swipe refresh icon color in wallpapers section.
-
-#### Toolbar
-* `toolbarIcon` &#8594; **(3)**. Since release [**1.0.7**](https://github.com/danimahardhika/candybar-library/releases/tag/1.0.7) `home_title` and `home_subtitle` color changed to `homeTitle`.
-* `toolbarIconDark` &#8594; `toolbarIcon` for dark theme.
-
-#### Toolbar Search
-* `searchToolbar` &#8594; Search background color.
-* `searchToolbarDark` &#8594; `searchToolbar` for dark theme.
-* `searchToolbarIcon` &#8594; Search icon color.
-* `searchToolbarIconDark` &#8594; `searchToolbarIcon` for dark theme.
-* `searchToolbarHintText` &#8594; Search hint text color.
-* `searchToolbarHintTextDark` &#8594; `searchToolbarHintText` for dark theme.
-
-#### Home
-* `homeTitle`
-* `homeTitleDark` &#8594; `homeTitle` for dark theme.
-
-#### Tab
-* `tabIndicator` &#8594; **(16)**
-* `tabIndicatorDark` &#8594; `tabIndicator` for dark theme.
-* `tabText` &#8594; **(15)**
-* `tabText` &#8594; `tabText` for dark theme.
-* `tabTextSelected` &#8594; **(14)**
-* `tabTextSelectedDark` &#8594; `tabTextSelected` for dark theme.
-
-#### Card
-* `cardBackground` &#8594; **(4)**
-* `cardBackgroundDark` &#8594; `cardBackground` for dark theme.
-* `cardRipple` &#8594; **(17)**
-* `cardRippleDark` &#8594; `cardRipple` for dark theme.
-* `cardSelected` &#8594; Card background color in Icon Request when missing app selected.
-* `cardSelectedDark` &#8594; `cardSelected` for dark theme.
-* `rippleAccent` &#8594; **(19)**
-* `rippleAccentDark` &#8594; `rippleAccent` for dark theme.
-
-#### Attributes
-* `mainBackground` &#8594; **(18)**
-* `mainBackgroundDark` &#8594; `mainBackground` for dark theme.
-* `primaryText` &#8594; **(5)**
-* `primaryTextDark` &#8594; `primaryText` for dark theme.
-* `secondaryText` &#8594; **(7)**
-* `secondaryTextDark` &#8594; `secondaryText` for dark theme.
-* `dividerList` &#8594; **(6)**
-* `dividerListDark` &#8594; `dividerList` for dark theme.
-
-#### Wallpaper Preview
-* `wallpaperStatusBar` &#8594; Wallpaper preview status bar color.
-* `wallpaperToolbar` &#8594; Wallpaper preview toolbar color.
+* `splashColor` &#8594; Splash screen background color
+#### Navigation View
+* `navigationViewTitle` &#8594; **12**
+* `navigationViewTitleBack` &#8594; **13**
+* `navigationViewText` &#8594; **16**
+* `navigationViewTextDark` &#8594; `navigationViewText` for dark theme
+* `navigationViewTextSelected` &#8594; **14**
+* `navigationViewTextSelectedDark` &#8594; `navigationViewTextSelected` for dark theme
+* `navigationViewSelectedBackground` &#8594; **15**
+* `navigationViewSelectedBackgroundDark` &#8594; `navigationViewSelectedBackground` for dark theme
 
 ## 2. Navigation Drawer Icons
 * `ic_drawer_home.png` &#8594; Home
