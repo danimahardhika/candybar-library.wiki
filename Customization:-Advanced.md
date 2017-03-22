@@ -1,4 +1,5 @@
-<p><b>NOTE:</b> <i>Customization <b>mostly</b> related to dashboard, not Icon Pack.</i></p>
+**NOTE:** Customization mostly related to dashboard, not Icon Pack.
+
 ## 1. Dashboard Colors
 Open `colors.xml` inside values folder.
 
@@ -83,7 +84,6 @@ Open `colors.xml` inside values folder.
 * `ic_drawer_settings.png` &#8594; Settings
 * `ic_drawer_faqs.png` &#8594; FAQs
 * `ic_drawer_about.png` &#8594; About
-* `ic_drawer_donate.png` &#8594; Support Development
 
 Those are icon name for navigation drawer icons. If you want to replace the icon, create image `.png` format with `114 x 114` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
 
@@ -125,7 +125,6 @@ Default font used is Roboto. If you want to change it, create folder inside `ass
 * `Font-Bold.ttf` &#8594; Bold font
 * `Font-Medium.ttf` &#8594; Medium font
 * `Font-Regular.ttf` &#8594; Default font
-* ~~`Font-Light.ttf` &#8594; Light Font~~ Since release [**1.2.0**](https://github.com/danimahardhika/candybar-library/releases/tag/1.2.0) `Font-Light.ttf` no longer used
 
 Rename your font exactly same as font name provided above. Copy to `fonts` folder inside `assets` folder.
 
@@ -134,7 +133,7 @@ Open `dashboard_icon_name_replacer.xml` inside values folder.
 * `enable_icon_name_replacer` &#8594; `(true)` Enable icon name replacer. `(false)` Disable icon name replacer.
 * `icon_name_replacer` &#8594; Put specific word that you want to repalce.
 
-_<p>Here an example</p>_
+_Here an example_
 
 You want to remove word `app_` or replace word `app_` with `(blank)`.
 ```xml
@@ -174,8 +173,10 @@ Copy and paste this
 ```xml 
 <string name="splash_screen_title">CandyBar Material Dashboard</string>
 ``` 
-to `dashboard_configurations.xml`. Replace "CandyBar Material Dashboard" with your own text. 
-_<p>Here an example</p>_
+to `dashboard_configurations.xml`. Replace "CandyBar Material Dashboard" with your own text.
+
+_Here an example_
+
 ```xml
 <string name="splash_screen_title">My Own Text</string>
 ```
