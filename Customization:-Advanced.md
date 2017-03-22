@@ -5,7 +5,7 @@ Open `colors.xml` inside values folder.
 
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5RmRValRYajhFRU0" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5SlI2aldMenVqYnM" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5R01hT2NoNDNJaUU" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5QUpOZmpPUURoQkk" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5aUp6b29lSHk2YVE" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5RkFZbmxrSERQQkE" width="220" align="middle"/> <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5c0p3Vkxubm94WDQ" width="440" align="middle"/></p>
 
-* `colorPrimary` &#8594; **2**
+* `colorPrimary` &#8594; **2**, **10**
 * `colorPrimaryDark` &#8594; **1**
 * `colorAccent` &#8594; **6**
 * `darkColorPrimary` &#8594; `colorPrimary` for dark theme
