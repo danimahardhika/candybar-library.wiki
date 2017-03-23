@@ -36,7 +36,7 @@
 6. [Mesh Launcher](https://play.google.com/store/apps/details?id=mesh.com.meshui)
 7. [Peek Launcher](https://play.google.com/store/apps/details?id=com.waffleware.launcher)
 8. [Z Launcher](https://play.google.com/store/apps/details?id=com.nokia.z)
-9 .[Launch by Quixey Launcher](https://play.google.com/store/apps/details?id=com.quixey.launch)
+9. [Launch by Quixey Launcher](https://play.google.com/store/apps/details?id=com.quixey.launch)
 
 ### Partial Compatible
 1. [+HOME](https://play.google.com/store/apps/details?id=jp.co.a_tm.android.launcher) &#8594; Only support +HOME icon picker, need to apply icon manually (Tap and hold then edit)
