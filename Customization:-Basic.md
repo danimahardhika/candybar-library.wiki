@@ -4,9 +4,8 @@ Files that you need to see:
 
 1. [`dashboard_configurations.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#1-dashboard-configurations)
 2. [`License.java`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#2-license-checker-donation-and-premium-request)
-3. [`dashboard_icons.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#3-dashboard-icons)
-4. [`dashboard_icon_pack.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#4-icon-pack-related)
-5. [`changelog.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#5-changelog)
+3. [`dashboard_icon_pack.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#4-icon-pack-related)
+4. [`changelog.xml`](https://github.com/danimahardhika/candybar-library/wiki/Customization:-Basic#5-changelog)
 
 ## 1. Dashboard Configurations
 Open `dashboard_configurations.xml` inside values folder, there will be a lot of options to configure the dashboard.
@@ -81,6 +80,10 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 #### Donation
 * `enable_donation` &#8594; `(true)` Enable and show donation in navigation drawer. `(false)` Disable and hide donation in navigation drawer.
 
+#### Icons
+* `show_icon_name` &#8594; `(true)` Show icon name below icon. `(false)` Hide icon name below icon.
+* `enable_icons_sort` &#8594; `(true)` Dashboard will sort icon list from `drawable.xml` alphabetically. `(false)` Dashboard will leave icon list from `drawable.xml` as it is. By disabling this, icons section will load faster. You can use [CandyBar Icons Builder](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#1-icons-builder) to generate `drawable.xml` that already sorted.
+
 ## 2. License Checker, Donation and Premium Request
 **NOTE: IF YOU DISABLE LICENSE CHECKER, DONATION AND PREMIUM REQUEST, JUST IGNORE THIS.** 
 
@@ -115,14 +118,6 @@ private static final String LICENSE_KEY = "abvd$dsfb1235sdfb125...";
 * `private static final InAppBilling[] DONATION_PRODUCT` &#8594; Donation InApp Product Id.
 
 **More info about InApp-Purchase can be found [here](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase).**
-
-## 3. Dashboard Icons
-Open `dashboard_icons.xml` inside values folder. Place your icon, `*.png` files, inside `drawable-nodpi` folder.
-
-* `icon_thumb_size` &#8594; Icon size.
-* `icon_picker_column_width` &#8594; Icon column width. Icon size + 32dp.
-* `show_icon_name` &#8594; `(true)` Show icon name below icon. `(false)` Hide icon name below icon.
-* `enable_icons_sort` &#8594; `(true)` Dashboard will sort icon list from `drawable.xml` alphabetically. `(false)` Dashboard will leave icon list from `drawable.xml` as it is. By disabling this, icons section will load faster. You can use [CandyBar Icons Builder](https://github.com/danimahardhika/candybar-library/wiki/CandyBar-Tools#1-icons-builder) to generate `drawable.xml` that already sorted.
 
 ## 4. Icon Pack Related
 Open `dashboard_icon_pack.xml` inside values folder.
