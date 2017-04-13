@@ -1,3 +1,12 @@
+## Requirements
+* Latest version of Android Studio
+* Android-SDK Build tools 25.0.2
+* API 25 SDK Platform
+* Latest version of Android Support Library
+* Java SE Development Kit 8
+
+Take a look on this [screenshot](https://raw.githubusercontent.com/danimahardhika/candybar-library/698d102f504f5a843af4f5bc67a340a09b3c5889/screenshots/requirements.jpg) for requirements
+
 ## 1. Download Sample Project
 First you need to download sample project from <a href="https://github.com/danimahardhika/candybar-sample" target="_blank">here</a>.
 
