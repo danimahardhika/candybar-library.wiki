@@ -161,7 +161,7 @@ I'm not sure about the rest
 * `drawer_text_color`
 
 ## 7. Frequently Asked Questions
-You can add more question and answer for FAQs, open `dashboard_faqs.xml` inside values folder.
+You can add more question and answer for FAQs or replace whole FAQs with your own question and answer. Copy `dashboard_faqs.xml` from [here](https://github.com/danimahardhika/candybar-library/tree/master/core/src/main/res/values), paste inside values folder. You can edit `dashboard_faqs.xml` to add, remove, or replace whole FAQs with your own. If you want to restore to original FAQs, just delete `dashboard_faqs.xml` from values folder.
 
 ## 8. Splash Screen Text
 Copy and paste this 
