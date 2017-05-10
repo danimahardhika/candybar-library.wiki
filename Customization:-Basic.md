@@ -11,6 +11,7 @@ Files that you need to see:
 Open `dashboard_configurations.xml` inside values folder, there will be a lot of options to configure the dashboard.
 #### Theme
 * `use_dark_theme` &#8594; `(true)` Use dark theme as default theme. `(false)` Use light theme as default theme.
+* `enable_shadow` &#8594; `(true)` Enable shadow. `(false)` Disable shadow.
 
 #### Muzei Live Wallpaper
 * `muzei_art_source_name` &#8594; Muzei Live Wallpaper art source name.
