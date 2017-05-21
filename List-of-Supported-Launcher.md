@@ -38,6 +38,7 @@
 12. New Launcher
 13. S Launcher
 14. [Open Launcher](https://play.google.com/store/apps/details?id=com.benny.openlauncher)
+15. [Flick Launcher](https://play.google.com/store/apps/details?id=com.universallauncher.universallauncher)
 
 ### Partial Compatible
 1. [+HOME](https://play.google.com/store/apps/details?id=jp.co.a_tm.android.launcher) &#8594; Only support +HOME icon picker, need to apply icon manually (Tap and hold then edit)
