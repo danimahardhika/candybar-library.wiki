@@ -1,0 +1,49 @@
+This configuration is optional, but for future updates I think I'm going to add new configurations here.
+
+## What is dashboard configuration?
+Basically it provides some options, but it must be configured programmatically. Dashboard configuration only available in release [3.2.0](https://github.com/danimahardhika/candybar-library/releases/tag/3.2.0) and above.
+
+## How to configure it?
+1. Open `CandyBar.java` inside `apps\java\com.yourpackagename\applications\` then you will see something like this,
+```java
+public class CandyBar extends CandyBarApplication {
+
+    @Override
+    public void onCreate() {
+        initApplication();
+    }
+}
+```
+2. Declare the configuration class and pass it to `initApplication()`
+```java
+public class CandyBar extends CandyBarApplication {
+
+    @Override
+    public void onCreate() {
+        Configuration configuration = new Configuration();
+        initApplication(configuration);
+    }
+}
+```
+3. At the moment you are using default generated configuration, you customize it based on your needs. These are available customization,
+* `setGenerateAppFilter(boolean)` &#8594; Generate `appfilter.xml` when building icon request
+* `setGenerateAppMap(boolean)` &#8594; Generate `appmap.xml` when building icon request
+* `setGenerateThemeResources(boolean)` &#8594; Generate `theme_resources.xml` when building icon request
+* `setIncludeIconRequestToEmailBody(boolean)` &#8594; Include icon request text to email body
+* `setNavigationIcon(NavigationIcon)` &#8594; Change navigation icon (top left)
+* `setNavigationViewHeaderStyle(NavigationViewHeaderStyle)` &#8594; Change navigation drawer header style
+* `setHomeGridStyle(GridStyle)` &#8594; Change home grid style, card of flat.
+* `setApplyGridStyle(GridStyle)` &#8594; Change apply grid style, card of flat.
+* `setWallpapersGridStyle(GridStyle)` &#8594; Change wallpapers grid style, card of flat.
+* `setRequestStyle(Style)` &#8594; Change request style, card or flat.
+* `setAboutStyle(Style)` &#8594; Change about style, card or flat.
+* `setSocialIconColor(IconColor)` &#8594; Change icon color of iconized social buttons
+* `setAutomaticIconsCountEnabled(boolean)` &#8594; Enable or disable automatic icons counting
+* `setCustomIconsCount(int)` &#8594; Set custom number for icons count
+* `setShowTabAllIcons(boolean)` &#8594; Add tab showing all icons inside icons section
+* `setTabALlIconsTitle(String)` &#8594; Set all icons tab title, default it "All Icons".
+* `setCategoryForTabAllIcons(String[])` &#8594; Set which category will be included inside all icons tab, default all categories will be included.
+* `setShadowEnabled(boolean)` &#8594; Enable or disable shadow
+* `setDashboardThemingEnabled(boolean)` &#8594; Enable or disable dashboard theme, if disabled user not be able to change dashboard theme from settings.
+* `setWallpaperGridPreviewQUality(int)` &#8594; Set wallpaper grid thumbnail preview quality
+* `setCrashReportEnabled(boolean)` &#8594; Enable or disable crash report
