@@ -1,4 +1,4 @@
-**NOTE:** __Customization__ **mostly** related to dashboard, not Icon Pack.
+**NOTE:** Customization mostly related to the dashboard, not Icon Pack.
 
 Files that you need to see:
 
@@ -11,7 +11,6 @@ Files that you need to see:
 Open `dashboard_configurations.xml` inside values folder, there will be a lot of options to configure the dashboard.
 #### Theme
 * `use_dark_theme` &#8594; `(true)` Use dark theme as default theme. `(false)` Use light theme as default theme.
-* `enable_shadow` &#8594; `(true)` Enable shadow. `(false)` Disable shadow.
 
 #### Muzei Live Wallpaper
 * `muzei_art_source_name` &#8594; Muzei Live Wallpaper art source name.
@@ -35,7 +34,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 #### Navigation Drawer
 * `navigation_view_header` &#8594; Navigation drawer header image, you can use drawable or image url. If you don't want to show image just set to empty `<string name="navigation_view_header"></string>`.
 
-<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5MVRUQUxkNFk4N0U" width="400" align="middle"></p>
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5MVRUQUxkNFk4N0U" width="400" align="middle"/></p>
 <p align="center">Navigation view header should have 4:3 aspect ratio</p>
 
 * `navigation_view_header_title` &#8594; Text on navigation drawer header. If you don't want to show text just set to empty `<string name="navigation_view_header_title"></string>`.
@@ -59,23 +58,32 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `enable_wallpaper_download` &#8594; `(true)` User able to download wallpaper. `(false)` User not able to download wallpaper, but user still able to apply wallpaper from dashboard.
 * `card_wallpaper_auto_generated_color` &#8594; `(true)` Wallpaper card background color will be generated automatically based on wallpaper vibrant color. `(false)` Wallpaper card background will remain white or dark grey depends on theme used, light or dark.
 * `wallpaper_show_name_author` &#8594; `(true)` Show name and author below wallpaper. `(false)` Hide name and author below wallpaper.
-* `wallpaper_grid_preview_quality` &#8594; Set wallpapers grid preview image quality. Higher value means higher quality.
 
 #### About
 * `about_image` &#8594; About header image, you can use drawable or image url for about header image. If you don't want to show image just set to empty `<string name="about_image"></string>`.
 
-<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXhqMHh4X1hROFE" width="400" align="middle"></p>
+<p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5ZXhqMHh4X1hROFE" width="400" align="middle"/></p>
 <p align="center">About image should have 16:7 aspect ratio</p>
 
 * `about_profile_image` &#8594; Profile image on about header, you can use drawable or image url for profile image.
 * `about_title` &#8594; Text below `about_profile_image`.
 * `about_desc` &#8594; Text below `about_title`.
-* `about_email_title` &#8594; Email text.
-* `about_email` &#8594; Email address that will be used to contact developer from about. If you don't want to show email just set `about_email` to empty `<string name="about_email"></string>`.
-* `about_link_1_title` &#8594; Link 1 text. Link 1 must be included.
-* `about_link_1_url` &#8594; Link 1 url, you can set url freely, just put the url here.
-* `about_link_2_title` &#8594; Link 2 text. Link 2 is optional.
-* `about_link_2_url` &#8594; Link 2 url, you can set url freely, just put the url here. If you don't want to show link 2, just set `about_link_2_url` to empty `<string name="about_link_2_url"></string>`.
+* `about_social_links` &#8594; Social link inside about, supported url Email, Behance, Dribbble, Facebook, Github, Google+, Instagram, Pinterest, Twitter. The link will be marked as regular website if doesn't listed.
+
+_Here an example_
+
+```xml
+<string-array name="about_social_links">
+    <item>https://www.instagram.com/_u/yourusername</item>
+    <item>https://twitter.com/</item>
+    <item>https://www.behance.net/</item>
+    <item>https://plus.google.com/u/1/+yourusername</item>
+    <item>http://github.com/yourusername</item>
+    <item>http://www.yourwebsite.com</item>
+    <item>your@email.com</item>
+</string-array>
+```
+
 * `show_contributors_dialog` &#8594; Show contributors dialog inside about section. Take a look inside `values/xml/contributors.xml` to add contributors.
 
 #### Donation
