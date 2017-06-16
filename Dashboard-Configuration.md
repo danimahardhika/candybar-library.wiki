@@ -47,3 +47,66 @@ public class CandyBar extends CandyBarApplication {
 * `setDashboardThemingEnabled(boolean)` &#8594; Enable or disable dashboard theme, if disabled user not be able to change dashboard theme from settings.
 * `setWallpaperGridPreviewQUality(int)` &#8594; Set wallpaper grid thumbnail preview quality
 * `setCrashReportEnabled(boolean)` &#8594; Enable or disable crash report
+
+## What is default configuration?
+By calling
+```java
+Configuration configuration = new Configuration();
+```
+It's the same as
+```java
+Configuration configuration = new Configuration();
+
+configuration.setGenerateAppFilter(true);
+configuration.setGenerateAppMap(false);
+configuration.setGenerateThemeResources(false);
+configuration.setIncludeIconRequestToEmailBody(true);
+configuration.setNavigationIcon(NavigationIcon.STYLE_1);
+configuration.setNavigationViewHeaderStyle(NavigationViewHeader.NORMAL);
+configuration.setHomeGridStyle(GridStyle.CARD);
+configuration.setApplyGridStyle(GridStyle.CARD);
+configuration.setRequestStyle(Style.PORTRAIT_FLAT_LANDSCAPE_CARD);
+configuration.setWallpapersGridStyle(GridStyle.CARD);
+configuration.setAboutStyle(Style.PORTRAIT_FLAT_LANDSCAPE_CARD);
+configuration.setSocialIconColor(IconColor.PRIMARY_TEXT);
+configuration.setAutomaticIconsCountEnabled(true);
+configuration.setShowTabAllIcons(false);
+configuration.setTabAllIconsTitle("All Icons");
+configuration.setShadowEnabled(true);
+configuration.setDashboardThemingEnabled(true);
+configuration.setWallpaperGridPreviewQuality(4);
+configuration.setCrashReportEnabled(true);
+```
+So if you are not going to change the default configuration, you don't need to add it.
+
+## Still confused?
+Here a sample configuration
+```java
+public class CandyBar extends CandyBarApplication {
+
+    @Override
+    public void onCreate() {
+        Configuration configuration = new Configuration();
+        
+        configuration.setGenerateAppFilter(true);
+        configuration.setGenerateAppMap(true);
+        configuration.setGenerateThemeResources(true);
+        
+        configuration.setNavigationIcon(NavigationIcon.STYLE_4);
+        configuration.setNavigationViewHeaderStyle(NavigationViewHeader.NONE);
+        
+        configuration.setHomeGridStyle(GridStyle.FLAT);
+        configuration.setApplyGridStyle(GridStyle.FLAT);
+        configuration.setWallpapersGridStyle(GridStyle.FLAT);
+        configuration.setRequestStyle(Style.PORTRAIT_FLAT_LANDSCAPE_FLAT);
+        configuration.setAboutStyle(Style.PORTRAIT_FLAT_LANDSCAPE_FLAT);
+
+        configuration.setShowTabAllIcons(true);
+        configuration.setCategoryForTabAllIcons(new String[] {
+                "Games", "Apps"
+        });
+
+        initApplication(configuration);
+    }
+}
+```
