@@ -71,6 +71,7 @@ configuration.setWallpapersGridStyle(GridStyle.CARD);
 configuration.setAboutStyle(Style.PORTRAIT_FLAT_LANDSCAPE_CARD);
 configuration.setSocialIconColor(IconColor.PRIMARY_TEXT);
 configuration.setAutomaticIconsCountEnabled(true);
+configuration.setShowTabIconsCount(false);
 configuration.setShowTabAllIcons(false);
 configuration.setTabAllIconsTitle("All Icons");
 configuration.setShadowEnabled(true);
