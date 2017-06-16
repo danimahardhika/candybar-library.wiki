@@ -67,8 +67,8 @@ Open `colors.xml` inside values folder.
 * `fastScrollHandleDark` &#8594; `fastScrollHandle` for dark theme
 
 #### Popup Bubble
-* `popupBubble` &#8594; **17**
-* `popupBubbleText` &#8594; **18**
+* ~`popupBubble` &#8594; **17**~
+* ~`popupBubbleText` &#8594; **18**~
 
 ## 2. Navigation Drawer Icons
 * `ic_drawer_home.png` &#8594; Home
@@ -95,18 +95,18 @@ Those are icon name for navigation drawer icons. If you want to replace the icon
 * `ic_launcher_go.png` &#8594; GO Launcher
 * `ic_launcher_holo.png` &#8594; Holo Launcher
 * `ic_launcher_holohd.png` &#8594; Holod Launcher HD
-* `ic_launcher_itop.png` &#8594; iTop Launcher
-* `ic_launcher_kk.png` &#8594; KK Launcher
+* ~`ic_launcher_itop.png` &#8594; iTop Launcher~ Removed
+* ~`ic_launcher_kk.png` &#8594; KK Launcher~ Removed
 * `ic_launcher_lg.png` &#8594; LG Home
 * `ic_launcher_lucid.png` &#8594; Lucid Launcher
 * `ic_launcher_m.png` &#8594; M Launcher
 * `ic_launcher_mini.png` &#8594; Mini Launcher
-* `ic_launcher_mn.png` &#8594; MN Launcher
-* `ic_launcher_new.png` &#8594; New Launcher
+* ~`ic_launcher_mn.png` &#8594; MN Launcher~ Removed
+* ~`ic_launcher_new.png` &#8594; New Launcher~ Removed
 * `ic_launcher_next.png` &#8594; Next Launcher
 * `ic_launcher_nougat.png` &#8594; Nougat Launcher
 * `ic_launcher_nova.png` &#8594; Nova Launcher
-* `ic_launcher_s.png` &#8594; S Launcher
+* ~`ic_launcher_s.png` &#8594; S Launcher~ Removed
 * `ic_launcher_smart.png` &#8594; Smart Launcher
 * `ic_launcher_solo.png` &#8594; Solo Launcher
 * `ic_launcher_v.png` &#8594; V Launcher
@@ -116,7 +116,7 @@ Those are icon name for navigation drawer icons. If you want to replace the icon
 Those are icon name for launchers. If you want to replace the icon, create image `.png` format with `256 x 256` pixels dimensions, name it exactly same as icon name provided above. Copy `*.png` file to `drawable-xxxhdpi` folder.
 
 ## 4. Dashboard Font
-Default font used is Roboto. If you want to change it, create folder inside `assets` folder named `fonts`. You will need 3 types of font for regular, medium, and bold.
+System font will be used as default. If you want to change it, create folder inside `assets` folder named `fonts`. You will need 3 types of font for regular, medium, and bold.
 * `Font-Bold.ttf` &#8594; Bold font
 * `Font-Medium.ttf` &#8594; Medium font
 * `Font-Regular.ttf` &#8594; Default font
@@ -160,11 +160,8 @@ I'm not sure about the rest
 * `drawer_tab_text_color`
 * `drawer_text_color`
 
-## 7. Frequently Asked Questions
-You can add more question and answer for FAQs or replace whole FAQs with your own question and answer. Copy `dashboard_faqs.xml` from [here](https://github.com/danimahardhika/candybar-library/tree/master/core/src/main/res/values), paste inside values folder. You can edit `dashboard_faqs.xml` to add, remove, or replace whole FAQs with your own. If you want to restore to original FAQs, just delete `dashboard_faqs.xml` from values folder.
-
-## 8. Splash Screen Text
-Copy and paste this 
+## 7. Splash Screen Text
+Copy and paste this
 ```xml 
 <string name="splash_screen_title">CandyBar Material Dashboard</string>
 ``` 
