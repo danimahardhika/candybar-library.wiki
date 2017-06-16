@@ -25,7 +25,7 @@ public class CandyBar extends CandyBarApplication {
     }
 }
 ```
-3. At the moment you are using default generated configuration, you customize it based on your needs. These are available customization,
+3. At the moment you are using default generated configuration, you can customize it based on your needs. These are available customization,
 * `setGenerateAppFilter(boolean)` &#8594; Generate `appfilter.xml` when building icon request
 * `setGenerateAppMap(boolean)` &#8594; Generate `appmap.xml` when building icon request
 * `setGenerateThemeResources(boolean)` &#8594; Generate `theme_resources.xml` when building icon request
