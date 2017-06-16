@@ -40,6 +40,7 @@ public class CandyBar extends CandyBarApplication {
 * `setSocialIconColor(IconColor)` &#8594; Change icon color of iconized social buttons
 * `setAutomaticIconsCountEnabled(boolean)` &#8594; Enable or disable automatic icons counting
 * `setCustomIconsCount(int)` &#8594; Set custom number for icons count
+* `setShowTabIconsCount(boolean) &#8594; Show icons count in tab inside icons section
 * `setShowTabAllIcons(boolean)` &#8594; Add tab showing all icons inside icons section
 * `setTabALlIconsTitle(String)` &#8594; Set all icons tab title, default it "All Icons".
 * `setCategoryForTabAllIcons(String[])` &#8594; Set which category will be included inside all icons tab, default all categories will be included.
