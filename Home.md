@@ -7,6 +7,7 @@ Welcome to the CandyBar wiki.
 4. [Dashboard Configuration](https://github.com/danimahardhika/candybar-library/wiki/Dashboard-Configuration) &#8594; Optional
 
 ### Others
+* [Wallpaper Json Structure](https://github.com/danimahardhika/candybar-library/wiki/Wallpaper-Json-Structure)
 * [InApp-Purchase](https://github.com/danimahardhika/candybar-library/wiki/InApp-Purchase)
 * [How to Update](https://github.com/danimahardhika/candybar-library/wiki/How-to-Update)
 * [How to Migrate from Another Dashboard](https://github.com/danimahardhika/candybar-library/wiki/How-to-Migrate-From-Another-Dashboard)
