@@ -51,7 +51,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `dev_email` &#8594; Email address that will be used to send icon request.
 
 #### Cloud Wallpapers
-* `wallpaper_json` &#8594; Wallpaper json link. You can see json example <a href="https://github.com/danimahardhika/candybar-library/blob/master/json%20example/wallpaper_example.json">here</a>. If your Icon Pack doesn't contains any wallpaper, just set to empty `<string name="wallpaper_json"></string>`. Wallpapers section in navigation drawer will not visible. 
+* `wallpaper_json` &#8594; Wallpaper json link. You can see json example [here](https://github.com/danimahardhika/candybar-library/blob/master/json%20example/wallpaper_example.json). Already have different json? read [here](https://github.com/danimahardhika/candybar-library/wiki/Wallpaper-Json-Structure) to use different json structure. If your Icon Pack doesn't contains any wallpaper, just set to empty `<string name="wallpaper_json"></string>`. Wallpapers section in navigation drawer will not visible. 
 
 **NOTE:** Your wallpaper format **MUST** be `*.jpeg` or `*.jpg`.
 
