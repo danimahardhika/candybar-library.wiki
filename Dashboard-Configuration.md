@@ -48,6 +48,7 @@ public class CandyBar extends CandyBarApplication {
 * `setDashboardThemingEnabled(boolean)` &#8594; Enable or disable dashboard theme, if disabled user not be able to change dashboard theme from settings.
 * `setWallpaperGridPreviewQUality(int)` &#8594; Set wallpaper grid thumbnail preview quality
 * `setCrashReportEnabled(boolean)` &#8594; Enable or disable crash report
+* `setWallpaperJsonStructure(JsonStructure)` &#8594; Use different json structure for cloud wallpapers, read [here](https://github.com/danimahardhika/candybar-library/wiki/Wallpaper-Json-Structure) for more info.
 
 ## What is default configuration?
 By calling
