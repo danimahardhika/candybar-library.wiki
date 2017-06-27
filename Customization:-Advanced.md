@@ -63,12 +63,12 @@ Open `colors.xml` inside values folder.
 * `dividerListDark` &#8594; `dividerList` for dark theme
 
 #### Fast Scroll
-* `fastScrollHandle` &#8594; **19**
-* `fastScrollHandleDark` &#8594; `fastScrollHandle` for dark theme
+* ~`fastScrollHandle` &#8594; **19**~ **<sup>Removed</sup>**
+* ~`fastScrollHandleDark` &#8594; `fastScrollHandle` for dark theme~ **<sup>Removed</sup>**
 
 #### Popup Bubble
-* ~`popupBubble` &#8594; **17**~
-* ~`popupBubbleText` &#8594; **18**~
+* ~`popupBubble` &#8594; **17**~ **<sup>Removed</sup>**
+* ~`popupBubbleText` &#8594; **18**~ **<sup>Removed</sup>**
 
 ## 2. Navigation Drawer Icons
 * `ic_drawer_home.png` &#8594; Home
