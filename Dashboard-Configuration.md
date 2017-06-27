@@ -49,6 +49,7 @@ public class CandyBar extends CandyBarApplication {
 * `setWallpaperGridPreviewQUality(int)` &#8594; Set wallpaper grid thumbnail preview quality
 * `setCrashReportEnabled(boolean)` &#8594; Enable or disable crash report
 * `setWallpaperJsonStructure(JsonStructure)` &#8594; Use different json structure for cloud wallpapers, read [here](https://github.com/danimahardhika/candybar-library/wiki/Wallpaper-Json-Structure) for more info.
+* `setColoredApplyCard(boolean)` &#8594; Enable or disable auto generated color for launchers card.
 
 ## What is default configuration?
 By calling
@@ -79,6 +80,7 @@ configuration.setShadowEnabled(true);
 configuration.setDashboardThemingEnabled(true);
 configuration.setWallpaperGridPreviewQuality(4);
 configuration.setCrashReportEnabled(true);
+configuration.setColoredApplyCard(true);
 ```
 So if you are not going to change the default configuration, you don't need to add it.
 
