@@ -92,9 +92,10 @@ Those are icon name for navigation drawer icons. If you want to replace the icon
 * `ic_launcher_atom.png` &#8594; Atom Launcher
 * `ic_launcher_aviate.png` &#8594; Aviate Launcher
 * `ic_launcher_cm.png` &#8594; CM Theme Engine
+* `ic_launcher_evie.png` &#8594; Evie Launcher
 * `ic_launcher_go.png` &#8594; GO Launcher
 * `ic_launcher_holo.png` &#8594; Holo Launcher
-* `ic_launcher_holohd.png` &#8594; Holod Launcher HD
+* `ic_launcher_holohd.png` &#8594; Holo Launcher HD
 * ~`ic_launcher_itop.png` &#8594; iTop Launcher~ **<sup>Removed</sup>**
 * ~`ic_launcher_kk.png` &#8594; KK Launcher~ **<sup>Removed</sup>**
 * `ic_launcher_lg.png` &#8594; LG Home
