@@ -38,11 +38,13 @@ Check **Compact Empty Middle Packages** and delete `com.material.dashboard.candy
 
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5Um01WFVtRHlUUXM" width="380" align="middle"/>
 
-Open `AndroidManifest.xml`, change `package="com.material.dashboard.candybar.sample"` to your package name, for example `package="com.daeva112.iconpack.kendra.free"`. Still inside `AndroidManifest.xml`, scroll to bottom, take a look on image below, make sure B is same to A.
+#### Open `AndroidManifest.xml`
+Change `package="com.material.dashboard.candybar.sample"` to your package name, for example `package="com.daeva112.iconpack.kendra.free"`. Still inside `AndroidManifest.xml`, scroll to bottom, take a look on image below, make sure B is same to A.
 
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5NHh2a0VoRDZWXzA" width="600" align="middle"/>
 
-Open module:app `build.gradle`, change `applicationId "com.material.dashboard.candybar.sample"` to your package name, for example `applicationId "com.daeva112.iconpack.kendra.free"`. Open **Edit** -> **Find** -> **Replace in Path**. Text to find `import com.material.dashboard.candybar.sample.R;`. Replace with `import com.your.package.name.R;`, example `import com.daeva112.iconpack.kendra.free.R;`. Click **Find** then choose **All Files**.
+#### Open module:app `build.gradle`
+Change `applicationId "com.material.dashboard.candybar.sample"` to your package name, for example `applicationId "com.daeva112.iconpack.kendra.free"`. Open **Edit** -> **Find** -> **Replace in Path**. Text to find `import com.material.dashboard.candybar.sample.R;`. Replace with `import com.your.package.name.R;`, example `import com.daeva112.iconpack.kendra.free.R;`. Click **Find** then choose **All Files**.
 
 <p align="center"><img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5d1pfOG00Wk1VZVE" width="380" align="middle"/>
 
