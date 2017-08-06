@@ -46,10 +46,11 @@ public class CandyBar extends CandyBarApplication {
 * `setCategoryForTabAllIcons(String[])` &#8594; Set which category will be included inside all icons tab, default all categories will be included.
 * `setShadowEnabled(boolean)` &#8594; Enable or disable shadow
 * `setDashboardThemingEnabled(boolean)` &#8594; Enable or disable dashboard theme, if disabled user not be able to change dashboard theme from settings.
-* `setWallpaperGridPreviewQUality(int)` &#8594; Set wallpaper grid thumbnail preview quality
+* `setWallpaperGridPreviewQuality(int)` &#8594; Set wallpaper grid thumbnail preview quality
 * `setCrashReportEnabled(boolean)` &#8594; Enable or disable crash report
 * `setWallpaperJsonStructure(JsonStructure)` &#8594; Use different json structure for cloud wallpapers, read [here](https://github.com/danimahardhika/candybar-library/wiki/Wallpaper-Json-Structure) for more info.
 * `setColoredApplyCard(boolean)` &#8594; Enable or disable auto generated color for launchers card.
+* `setOtherApps(OtherApp[])` &#8594; Show more apps inside a dialog, see here for more info.
 
 ## What is default configuration?
 By calling
@@ -114,4 +115,26 @@ public class CandyBar extends CandyBarApplication {
         initApplication(configuration);
     }
 }
+```
+
+## Show More Apps
+With release [3.3.0]() you can show more apps inside a dialog that will shown when user press more apps card in home section.
+```java
+Configuration configuration = new Configuration();
+...
+ OtherApp[] otherApps = new OtherApp[] {
+        new OtherApp(
+                //You can use png file (without extension) inside drawable-nodpi folder or url
+                "icon",
+                "Title",
+                "Description",
+                "http://www.url.com"),
+        new OtherApp(
+                //You can use png file (without extension) inside drawable-nodpi folder or url
+                "https://avatars1.githubusercontent.com/u/23138905?v=3&amp;s=300",
+                "Title",
+                "Description, long description. This is an example of long description.",
+                "https://play.google.com/store/apps/details?id=com.material.dashboard.candybar.demo")
+};
+configuration.setOtherApps(otherApps);
 ```
