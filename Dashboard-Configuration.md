@@ -50,7 +50,7 @@ public class CandyBar extends CandyBarApplication {
 * `setCrashReportEnabled(boolean)` &#8594; Enable or disable crash report
 * `setWallpaperJsonStructure(JsonStructure)` &#8594; Use different json structure for cloud wallpapers, read [here](https://github.com/danimahardhika/candybar-library/wiki/Wallpaper-Json-Structure) for more info.
 * `setColoredApplyCard(boolean)` &#8594; Enable or disable auto generated color for launchers card.
-* `setOtherApps(OtherApp[])` &#8594; Show more apps inside a dialog, see here for more info.
+* `setOtherApps(OtherApp[])` &#8594; Show more apps inside a dialog, see [here](https://github.com/danimahardhika/candybar-library/wiki/Dashboard-Configuration#show-more-apps) for more info.
 
 ## What is default configuration?
 By calling
@@ -118,7 +118,7 @@ public class CandyBar extends CandyBarApplication {
 ```
 
 ## Show More Apps
-With release [3.3.0]() you can show more apps inside a dialog that will shown when user press more apps card in home section.
+With release [3.3.0](https://github.com/danimahardhika/candybar-library/releases/tag/3.3.0) you can show more apps inside a dialog that will shown when user press more apps card in home section.
 ```java
 Configuration configuration = new Configuration();
 ...
