@@ -45,7 +45,7 @@ public class CandyBar extends CandyBarApplication {
 * `setTabAllIconsTitle(String)` &#8594; Set all icons tab title, default it "All Icons".
 * `setCategoryForTabAllIcons(String[])` &#8594; Set which category will be included inside all icons tab, default all categories will be included.
 * `setShadowEnabled(boolean)` &#8594; Enable or disable shadow
-* `setShadowEnabled(ShadowOptions)` &#8594; Use options for shadow, see [here]() for more info.
+* `setShadowEnabled(ShadowOptions)` &#8594; Use options for shadow, see [here](https://github.com/danimahardhika/candybar-library/wiki/Dashboard-Configuration#shadow-options) for more info.
 * `setDashboardThemingEnabled(boolean)` &#8594; Enable or disable dashboard theme, if disabled user not be able to change dashboard theme from settings.
 * `setWallpaperGridPreviewQuality(int)` &#8594; Set wallpaper grid thumbnail preview quality
 * `setCrashReportEnabled(boolean)` &#8594; Enable or disable crash report
