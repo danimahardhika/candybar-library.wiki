@@ -45,6 +45,7 @@ public class CandyBar extends CandyBarApplication {
 * `setTabAllIconsTitle(String)` &#8594; Set all icons tab title, default it "All Icons".
 * `setCategoryForTabAllIcons(String[])` &#8594; Set which category will be included inside all icons tab, default all categories will be included.
 * `setShadowEnabled(boolean)` &#8594; Enable or disable shadow
+* `setShadowEnabled(ShadowOptions)` &#8594; Use options for shadow, see [here]() for more info.
 * `setDashboardThemingEnabled(boolean)` &#8594; Enable or disable dashboard theme, if disabled user not be able to change dashboard theme from settings.
 * `setWallpaperGridPreviewQuality(int)` &#8594; Set wallpaper grid thumbnail preview quality
 * `setCrashReportEnabled(boolean)` &#8594; Enable or disable crash report
@@ -137,4 +138,23 @@ Configuration configuration = new Configuration();
                 "https://play.google.com/store/apps/details?id=com.material.dashboard.candybar.demo")
 };
 configuration.setOtherApps(otherApps);
+```
+
+## Shadow Options
+With release [3.3.2](https://github.com/danimahardhika/candybar-library/releases/tag/3.3.2) you can use options to disable or enable shadow.
+```java
+Configuration configuration = new Configuration();
+...
+ShadowOptions options = new ShadowOptions();
+//Enable or disable toolbar shadow
+options.setToolbarEnabled(true);
+//Enable or disable card shadow
+options.setCardEnabled(false);
+//Enable or disable floating action button shadow
+options.setFabEnabled(true);
+//Enable or disable tap intro shadow
+options.setTapIntroEnabled(true);
+
+//Don't forget to pass it to configuration
+configuration.setShadowEnabled(options);
 ```
