@@ -1,7 +1,7 @@
 ## Requirements
 * Latest version of Android Studio
-* Android-SDK Build tools 25.0.2
-* API 25 SDK Platform
+* Android-SDK Build tools 27
+* API 26 SDK Platform
 * Latest version of Android Support Library
 * Java SE Development Kit 8
 
